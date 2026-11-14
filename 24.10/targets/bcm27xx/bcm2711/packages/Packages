@@ -7,8 +7,8 @@ URL: http://openwrt.org/
 Architecture: aarch64_cortex-a72
 Installed-Size: 266240
 Filename: base-files_6~d9340319c6_aarch64_cortex-a72.ipk
-Size: 52077
-SHA256sum: 2df667a6bb34e54252e86f88f0d746056f1b7fad2aa07cc5ebc8cfdb26c78530
+Size: 52072
+SHA256sum: 51e22cf8c03c9c1520c33112217977152cc015b6f04cff1ffb7454a9142631cc
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: bcm27xx-gpu-fw
@@ -589,8 +589,8 @@ URL: https://www.open-mesh.org/
 Architecture: aarch64_cortex-a72
 Installed-Size: 327680
 Filename: kmod-batman-adv_6.6.138.2025.4-r2_aarch64_cortex-a72.ipk
-Size: 102951
-SHA256sum: 6ee7ad1b0c1ddb131947e3985d5a46b3a345dbdc927a9a3dcc1d263792cb0d68
+Size: 102944
+SHA256sum: 2950582e84833fa4befd2e63472efd7bebde40a42695c38180dc4cabe7fce20d
 Description:  B.A.T.M.A.N. (better approach to mobile ad-hoc networking) is
  a routing protocol for multi-hop ad-hoc mesh networks. The
  networks may be wired or wireless. See
@@ -1257,8 +1257,8 @@ Section: kernel
 Architecture: aarch64_cortex-a72
 Installed-Size: 133120
 Filename: kmod-dot11ah_6.6.138.2.0.0-r2_aarch64_cortex-a72.ipk
-Size: 32598
-SHA256sum: d1f37d3ca409d53896fb99b4a8783996bb70f6d2454b859bdde0545b301b554e
+Size: 32611
+SHA256sum: dda5aa597b70fa51431e7d3fbc733910a2e299904b8e5d8e4fda911b330805ad
 Description:  Core 802.11ah shim driver module for Morse Micro HaLow chips.
 
 Package: kmod-eeprom-93cx6
@@ -3414,8 +3414,8 @@ Section: kernel
 Architecture: aarch64_cortex-a72
 Installed-Size: 716800
 Filename: kmod-mm6108_6.6.138.mm6108-2.0.1-r2_aarch64_cortex-a72.ipk
-Size: 231845
-SHA256sum: c11619008374a9c3a84312c3e881490c2caeb03c8493ea1f391a7018ffbdef32
+Size: 231797
+SHA256sum: 76982ce60aac1b1a176ba0963ad345ab5f366bdb53e5470e4c8ca54ad8b6c9ba
 Description:  This package contains the proprietary wireless driver for the MorseMicro mm6108 chip SDIO interface.
 
 Package: kmod-mm8108
@@ -3427,8 +3427,8 @@ Section: kernel
 Architecture: aarch64_cortex-a72
 Installed-Size: 706560
 Filename: kmod-mm8108_6.6.138.2.0.0-r2_aarch64_cortex-a72.ipk
-Size: 219646
-SHA256sum: 5876f601d8c9fcb2ab7fa9eeec0c3be5c6ae90113e6fed33d68276486ffbf79a
+Size: 219675
+SHA256sum: 3f7cd3afde5865c058a49685b6aaaea34d0327b06324dcb84339c4e0738772b9
 Description:  This package contains the proprietary wireless driver for the MorseMicro mm8108 chip USB and SDIO interfaces.
 
 Package: kmod-mmc

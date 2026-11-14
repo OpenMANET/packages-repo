@@ -97,8 +97,8 @@ Maintainer: OpenWrt LuCI community
 Architecture: mipsel_24kc
 Installed-Size: 573440
 Filename: luci-base_git-25.233.06936-53e6515_mipsel_24kc.ipk
-Size: 130753
-SHA256sum: 5faa1207e4ad158d66e5263f2f5dfb1ef3df6eaf3fc598819cd16777c3f953d6
+Size: 130752
+SHA256sum: 52f25417333e906597e3ea7f4af3b878919f2cba7d5ef0f7132920ba19573850
 Description:  LuCI core runtime
 
 Package: luci-lib-base
@@ -316,22 +316,6 @@ Filename: luci-proto-ppp_git-25.233.06936-53e6515_all.ipk
 Size: 3045
 SHA256sum: cf4947731afcc8fa79e18659a7a0552639f943526afa9d8dfb860a3dd00b148f
 Description:  Support for PPP/PPPoE/PPPoA/PPtP
-
-Package: luci-proto-relay
-Version: git-25.233.06936-53e6515
-Depends: libc, relayd
-Source: feeds/luci/protocols/luci-proto-relay
-SourceName: luci-proto-relay
-Section: luci
-SourceDateEpoch: 1755741336
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 10240
-Filename: luci-proto-relay_git-25.233.06936-53e6515_all.ipk
-Size: 2482
-SHA256sum: 3d4debdc968084a7af259b709567bb3acb136db6ad41ef235cd57973a3b3f7a1
-Description:  Support for relayd pseudo bridges
 
 Package: luci-proto-vxlan
 Version: git-25.233.06936-53e6515

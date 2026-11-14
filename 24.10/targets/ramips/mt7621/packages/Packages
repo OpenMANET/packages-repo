@@ -7,8 +7,8 @@ URL: http://openwrt.org/
 Architecture: mipsel_24kc
 Installed-Size: 337920
 Filename: base-files_6~d9340319c6_mipsel_24kc.ipk
-Size: 66484
-SHA256sum: a22da8e41b40548be70ab6217d3db98689eaaf1f4a3e5a8df37ded7b3a1f1ee9
+Size: 66487
+SHA256sum: 1622fc6fb7b8bb7fade3e1dbc3f46784f6307d6839fbb997b0c6cfcbab4a140d
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -437,8 +437,8 @@ URL: https://www.open-mesh.org/
 Architecture: mipsel_24kc
 Installed-Size: 276480
 Filename: kmod-batman-adv_6.6.138.2025.4-r2_mipsel_24kc.ipk
-Size: 103703
-SHA256sum: 6761dfa37b48568f417516463a0df4532dc7ee9cce3c8eb3b03982655be951bd
+Size: 103727
+SHA256sum: f971fa172e668a9bf994ff5c1371ff1d16fa10eee551f890d5df96800a47b599
 Description:  B.A.T.M.A.N. (better approach to mobile ad-hoc networking) is
  a routing protocol for multi-hop ad-hoc mesh networks. The
  networks may be wired or wireless. See
@@ -1055,8 +1055,8 @@ Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 102400
 Filename: kmod-dot11ah_6.6.138.2.0.0-r2_mipsel_24kc.ipk
-Size: 32439
-SHA256sum: 3f33786159eb32c2895d30a5f40479df685e17bdab1fe745d08e1094b8fe8e19
+Size: 32442
+SHA256sum: 34d67bdc05ddc61df3073a1f87f1dbe78c87094fa1e7b040344dda3e0fa077f8
 Description:  Core 802.11ah shim driver module for Morse Micro HaLow chips.
 
 Package: kmod-eeprom-93cx6
@@ -3122,8 +3122,8 @@ Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: kmod-mm8108_6.6.138.2.0.0-r2_mipsel_24kc.ipk
-Size: 221718
-SHA256sum: 29e827c1466ee7cd08aa78958684cdf43d624e363d12fd8c3fa436f42f5c8f7e
+Size: 221745
+SHA256sum: 723c9e69dc2149f198609956beb8dfc0073300d5cd87db1e5080af77f58883cd
 Description:  This package contains the proprietary wireless driver for the MorseMicro mm8108 chip USB and SDIO interfaces.
 
 Package: kmod-mmc

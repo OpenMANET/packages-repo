@@ -2,8 +2,6 @@
   "version": 2,
   "architecture": "aarch64_cortex-a72",
   "packages": {
-    "camera-onvif-server": "v_0_7-r3",
-    "dpp-handler": "3",
     "gst1-mod-rtspclientsink": "1.20.5-r1",
     "libgst1rtspserver": "1.20.5-r1",
     "luci-app-camera": "git-26.201.60481-fc332b0",
@@ -11,7 +9,7 @@
     "morse-board-config-hotplug-model": "mm8108-2.0.0-r1",
     "morse-board-config": "mm8108-2.0.0-r1",
     "morse-boot-prints": "2",
-    "morse-bundle": "2",
+    "morse-bundle": "3",
     "morse-button": "1",
     "morse-leds": "1",
     "morse-mode": "1",

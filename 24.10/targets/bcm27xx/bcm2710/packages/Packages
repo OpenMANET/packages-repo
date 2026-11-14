@@ -7,8 +7,8 @@ URL: http://openwrt.org/
 Architecture: aarch64_cortex-a53
 Installed-Size: 266240
 Filename: base-files_6~d9340319c6_aarch64_cortex-a53.ipk
-Size: 52075
-SHA256sum: d63ff81d61c9a62c77a8a98e2eec7ba5320b1455144192eb7b020cda5b696e2e
+Size: 52078
+SHA256sum: fa94d29e6f6cf52e48479884510c69c73280395e11a077da44db3410c0b77305
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: bcm27xx-gpu-fw
@@ -589,8 +589,8 @@ URL: https://www.open-mesh.org/
 Architecture: aarch64_cortex-a53
 Installed-Size: 327680
 Filename: kmod-batman-adv_6.6.138.2025.4-r2_aarch64_cortex-a53.ipk
-Size: 102955
-SHA256sum: 0055bc8f8ec4215134e918e2362ff1f8d86ccb3af59c1559925fe050fddf4b3b
+Size: 102942
+SHA256sum: 8c99fdee3deb0799e6d4302e3e4922d034297155df56cf0ac2ce6faf0910758f
 Description:  B.A.T.M.A.N. (better approach to mobile ad-hoc networking) is
  a routing protocol for multi-hop ad-hoc mesh networks. The
  networks may be wired or wireless. See
@@ -1257,8 +1257,8 @@ Section: kernel
 Architecture: aarch64_cortex-a53
 Installed-Size: 133120
 Filename: kmod-dot11ah_6.6.138.2.0.0-r2_aarch64_cortex-a53.ipk
-Size: 32606
-SHA256sum: 6161a098de6f5ae8b923996c716a5a5438c321ccbd700716197ff83515daaa40
+Size: 32616
+SHA256sum: 1b57eb6d8d735996fd621a2847b8c88522286664864a82834d0e3406143b9e10
 Description:  Core 802.11ah shim driver module for Morse Micro HaLow chips.
 
 Package: kmod-eeprom-93cx6
@@ -3401,8 +3401,8 @@ Section: kernel
 Architecture: aarch64_cortex-a53
 Installed-Size: 716800
 Filename: kmod-mm6108_6.6.138.mm6108-2.0.1-r2_aarch64_cortex-a53.ipk
-Size: 231839
-SHA256sum: 7a137440555bfd77766a0e395ebd0f380e41e9429e54547c3f186b420ee3d4d3
+Size: 231855
+SHA256sum: 8eb13ffa8dd957e8c4474babcf5475c19609e4637a4f33c93abebb1229360bf4
 Description:  This package contains the proprietary wireless driver for the MorseMicro mm6108 chip SDIO interface.
 
 Package: kmod-mmc

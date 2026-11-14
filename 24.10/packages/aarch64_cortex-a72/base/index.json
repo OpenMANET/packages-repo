@@ -164,7 +164,6 @@
     "qos-scripts": "1.3.1-r33",
     "r8152-firmware": "20241110-r2",
     "r8169-firmware": "20241110-r2",
-    "relayd": "2023.01.28~f646ba40-r1",
     "rpcd-mod-file": "2025.09.01~bba95191-r1",
     "rpcd-mod-iwinfo": "2025.09.01~bba95191-r1",
     "rpcd-mod-ucode": "2025.09.01~bba95191-r1",

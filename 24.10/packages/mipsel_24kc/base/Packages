@@ -1865,18 +1865,6 @@ Size: 42328
 SHA256sum: 57dfdca6d4210ebb0849b95ba7eee222de43da65259fa40bc41bd4be6365e7c9
 Description:  RealTek RTL8169 firmware
 
-Package: relayd
-Version: 2023.01.28~f646ba40-r1
-Depends: libc, libubox20240329
-License: GPL-2.0
-Section: net
-Architecture: mipsel_24kc
-Installed-Size: 81920
-Filename: relayd_2023.01.28~f646ba40-r1_mipsel_24kc.ipk
-Size: 9592
-SHA256sum: 3f9108a55d2b41ce0efd46a7f3a300bc446d9fa1b3675377594432d9e981dc6a
-Description:  Transparent routing / relay daemon
-
 Package: rpcd-mod-file
 Version: 2025.09.01~bba95191-r1
 Depends: libc, libubus20250102, libubox20240329, rpcd

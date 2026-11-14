@@ -3034,22 +3034,6 @@ Size: 42329
 SHA256sum: d27b5b4ab049dd0ef933639c2c0da10bc535835d760d242d58063ba70e8569b4
 Description:  RealTek RTL8169 firmware
 
-Package: relayd
-Version: 2023.01.28~f646ba40-r1
-Depends: libc, libubox20240329
-Source: feeds/base/network/services/relayd
-SourceName: relayd
-License: GPL-2.0
-Section: net
-SourceDateEpoch: 1765570807
-Maintainer: Felix Fietkau <nbd@nbd.name>
-Architecture: aarch64_cortex-a72
-Installed-Size: 81920
-Filename: relayd_2023.01.28~f646ba40-r1_aarch64_cortex-a72.ipk
-Size: 11765
-SHA256sum: 8b7ec9c5de303c1968565ddc3f3ee878b7312067a93a9690696bd7f6880ed567
-Description:  Transparent routing / relay daemon
-
 Package: rpcd-mod-file
 Version: 2025.09.01~bba95191-r1
 Depends: libc, libubus20250102, libubox20240329, rpcd

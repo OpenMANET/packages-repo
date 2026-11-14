@@ -2,7 +2,6 @@
   "version": 2,
   "architecture": "aarch64_cortex-a53",
   "packages": {
-    "dpp-handler": "3",
     "morse-board-config-hotplug-model": "mm8108-2.0.0-r1",
     "morse-board-config": "mm8108-2.0.0-r1",
     "morse-boot-prints": "2",

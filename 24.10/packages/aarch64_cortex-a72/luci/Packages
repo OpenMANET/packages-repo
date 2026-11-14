@@ -107,8 +107,8 @@ URL: https://github.com/openwrt/luci
 Architecture: aarch64_cortex-a72
 Installed-Size: 573440
 Filename: luci-base_git-25.233.06936-53e6515_aarch64_cortex-a72.ipk
-Size: 132028
-SHA256sum: ad6a887be7369135c2429dc3f781729075025d872f865dad7f76100caa3c1c2a
+Size: 132029
+SHA256sum: 3627591f1af45d82465580abde7b321c8c582a699f86ff0c9281d4880220db73
 Description:  LuCI core runtime
 
 Package: luci-compat
@@ -392,18 +392,6 @@ Filename: luci-proto-ppp_git-25.233.06936-53e6515_all.ipk
 Size: 3045
 SHA256sum: cf4947731afcc8fa79e18659a7a0552639f943526afa9d8dfb860a3dd00b148f
 Description:  Support for PPP/PPPoE/PPPoA/PPtP
-
-Package: luci-proto-relay
-Version: git-25.233.06936-53e6515
-Depends: libc, relayd
-Section: luci
-URL: https://github.com/openwrt/luci
-Architecture: all
-Installed-Size: 10240
-Filename: luci-proto-relay_git-25.233.06936-53e6515_all.ipk
-Size: 2482
-SHA256sum: 3d4debdc968084a7af259b709567bb3acb136db6ad41ef235cd57973a3b3f7a1
-Description:  Support for relayd pseudo bridges
 
 Package: luci-proto-vxlan
 Version: git-25.233.06936-53e6515

@@ -369,8 +369,8 @@ Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 107612160
 Filename: containerd_1.7.22-r1_aarch64_cortex-a72.ipk
-Size: 35168065
-SHA256sum: 364b9a4c5b5caf24d275117338dd0b0d6b53117999851f68ff44b2901e30e4d2
+Size: 35178204
+SHA256sum: 17b6a1821e80ccef83cf8dfeab00d23d047aeaa6abd1dd293b9c5cf6d5cabd58
 Description:  An industry-standard container runtime with an emphasis on simplicity, robustness and portability
 
 Package: dbus
@@ -405,8 +405,8 @@ Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 25815040
 Filename: docker_27.3.1-r1_aarch64_cortex-a72.ipk
-Size: 8346061
-SHA256sum: f0c032991bf4a40c09cc79e1f31d32c71207b4adc8e16af04043729e6497b220
+Size: 8348910
+SHA256sum: ff7a2da0fb089f5130853ef5e08b4094ab7086b7468f56020cf29b513d4a16e2
 Description:  The CLI used in the Docker CE and Docker EE products.
 
 Package: dockerd
@@ -424,8 +424,8 @@ Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 62330880
 Filename: dockerd_27.3.1-r3_aarch64_cortex-a72.ipk
-Size: 20420467
-SHA256sum: 505e4b4ddcd3ea5064eeb32df8f0d9ca4d68036daf9a2ce8c5e92db2c149391b
+Size: 20425747
+SHA256sum: 19b577d56467e8c8066d54e4fd673a2c7d082dacaa3ea22f5ee3b2f217980f5c
 Description:  The Docker CE Engine.
 
 Package: dump1090
@@ -2268,6 +2268,48 @@ Description:  PortAudio is a free, cross-platform, open-source, audio I/O librar
  intended to promote the exchange of audio software between developers on
  different platforms. Many applications use PortAudio for Audio I/O.
 
+Package: procps-ng-pkill
+Version: 4.0.4-r1
+Depends: libc, procps-ng
+Alternatives: 200:/usr/bin/pkill:/usr/libexec/pkill-procps-ng
+Source: feeds/packages/utils/procps-ng
+SourceName: procps-ng
+License: GPL-2.0-or-later
+LicenseFiles: COPYING COPYING.LIB
+Section: utils
+SourceDateEpoch: 1766058532
+URL: https://gitlab.com/procps-ng/procps
+CPE-ID: cpe:/a:procps-ng_project:procps-ng
+Architecture: aarch64_cortex-a72
+Installed-Size: 71680
+Filename: procps-ng-pkill_4.0.4-r1_aarch64_cortex-a72.ipk
+Size: 11966
+SHA256sum: 2ccb90b651f7732889c76e245a6506b8d04603f0a0fd016e332bedff5289e2a0
+Description:  Installs the applet pkill.
+
+Package: procps-ng
+Version: 4.0.4-r1
+Depends: libc, libncurses6
+Source: feeds/packages/utils/procps-ng
+SourceName: procps-ng
+License: GPL-2.0-or-later
+LicenseFiles: COPYING COPYING.LIB
+Section: utils
+SourceDateEpoch: 1766058532
+URL: https://gitlab.com/procps-ng/procps
+CPE-ID: cpe:/a:procps-ng_project:procps-ng
+Architecture: aarch64_cortex-a72
+Installed-Size: 204800
+Filename: procps-ng_4.0.4-r1_aarch64_cortex-a72.ipk
+Size: 52747
+SHA256sum: 3074c9e32e1d68e66c44729aa1796fd859305bd4775a0a0cb77b4720b3e0a12b
+Description:  procps is a set of command line and full-screen utilities that provide information out of the pseudo-filesystem
+ most commonly located at /proc. This filesystem provides a simple interface to the kernel data structures.
+ The programs of procps generally concentrate on the structures that describe the processess running on the system.
+ 
+ NOTE: some utilities provided by procps-ng packages (ps, uptime, kill, ...) are installed as busybox applets, by default.
+ Conflicting applets should be removed from the build to avoid file conflicts.
+
 Package: pv
 Version: 1.6.6-r1
 Depends: libc
@@ -2289,6 +2331,61 @@ Description:  Pipe Viewer is a terminal-based tool for monitoring the progress o
  two processes to give a visual indication of how quickly data is passing
  through, how long it has taken, how near to completion it is, and an
  estimate of how long it will be until completion.
+
+Package: python3-aiohttp
+Version: 3.9.3-r1
+Depends: libc, python3, python3-aiosignal, python3-async-timeout, python3-attrs, python3-charset-normalizer, python3-frozenlist, python3-multidict, python3-yarl
+Source: feeds/packages/lang/python/python-aiohttp
+SourceName: python-aiohttp
+License: Apache-2.0
+LicenseFiles: LICENSE.txt
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/aio-libs/aiohttp
+CPE-ID: cpe:/a:aiohttp:aiohttp
+Maintainer: Josef Schlehofer <pepe.schlehofer@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 1648640
+Filename: python3-aiohttp_3.9.3-r1_aarch64_cortex-a72.ipk
+Size: 567181
+SHA256sum: dd7c28ae7949192748aa3630b05c64e46bd3566ec2c652056899d3090fdb47f9
+Description:  Asynchronous HTTP client/server framework for asyncio and Python3.
+
+Package: python3-aiosignal
+Version: 1.3.1-r1
+Depends: libc, python3-light, python3-frozenlist
+Source: feeds/packages/lang/python/python-aiosignal
+SourceName: python-aiosignal
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/aio-libs/aiosignal
+Maintainer: Jeffery To <jeffery.to@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 30720
+Filename: python3-aiosignal_1.3.1-r1_aarch64_cortex-a72.ipk
+Size: 8476
+SHA256sum: 111c135bdb8b58d93638c99f79c2b19b157b9794c75a133f996a7f63db0728df
+Description:  A project to manage callbacks in asyncio projects.
+
+Package: python3-async-timeout
+Version: 4.0.2-r1
+Depends: libc, python3-light, python3-asyncio
+Source: feeds/packages/lang/python/python-async-timeout
+SourceName: python-async-timeout
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/aio-libs/async-timeout
+Maintainer: Josef Schlehofer <pepe.schlehofer@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 30720
+Filename: python3-async-timeout_4.0.2-r1_aarch64_cortex-a72.ipk
+Size: 8009
+SHA256sum: d54adc81f4e1d2457c77c357cee0864a2f0d662433dcb9186984d80848e05699
+Description:  Timeout context manager for asyncio programs
 
 Package: python3-asyncio
 Version: 3.11.14-r1
@@ -2319,6 +2416,26 @@ Description:  Python is an interpreted, interactive, object-oriented programming
  Unix variants including Linux and macOS, and on Windows.
  
  This package contains the asyncio module.
+
+Package: python3-attrs
+Version: 23.1.0-r1
+Depends: libc, python3-light
+Source: feeds/packages/lang/python/python-attrs
+SourceName: python-attrs
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://www.attrs.org/
+Maintainer: Jeffery To <jeffery.to@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 276480
+Filename: python3-attrs_23.1.0-r1_aarch64_cortex-a72.ipk
+Size: 90174
+SHA256sum: d0db784a04e751e9ad5f5843b928cc0078927361c815b60e2e15bdb5677f5504
+Description:  attrs is an MIT-licensed Python package with class decorators that ease
+ the chores of implementing the most common attribute-related object
+ protocols.
 
 Package: python3-base
 Version: 3.11.14-r1
@@ -2410,6 +2527,27 @@ Description:  Python is an interpreted, interactive, object-oriented programming
  Unix variants including Linux and macOS, and on Windows.
  
  This package contains the cgitb module.
+
+Package: python3-charset-normalizer
+Version: 3.3.2-r1
+Depends: libc, python3-light, python3-codecs, python3-logging
+Source: feeds/packages/lang/python/python-charset-normalizer
+SourceName: python-charset-normalizer
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/Ousret/charset_normalizer
+Maintainer: Jeffery To <jeffery.to@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 225280
+Filename: python3-charset-normalizer_3.3.2-r1_aarch64_cortex-a72.ipk
+Size: 78752
+SHA256sum: 7913fbf1b7bfecf4e97dc308691c6385ca506225459f0bb64fb0e775d2e004b1
+Description:  A library that helps you read text from an unknown charset encoding.
+ Motivated by chardet, I'm trying to resolve the issue by taking a new
+ approach. All IANA character set names for which the Python core library
+ provides codecs are supported.
 
 Package: python3-codecs
 Version: 3.11.14-r1
@@ -2591,6 +2729,48 @@ Description:  Python is an interpreted, interactive, object-oriented programming
  
  This package contains the email module.
 
+Package: python3-frozenlist
+Version: 1.4.0-r1
+Depends: libc, python3-light
+Source: feeds/packages/lang/python/python-frozenlist
+SourceName: python-frozenlist
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/aio-libs/frozenlist
+Maintainer: Jeffery To <jeffery.to@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 184320
+Filename: python3-frozenlist_1.4.0-r1_aarch64_cortex-a72.ipk
+Size: 42813
+SHA256sum: 47e29d96f0669402a0957e8174d777a58db026ff3e41869c590a2f4b80310785
+Description:  frozenlist.FrozenList is a list-like structure which implements
+ collections.abc.MutableSequence. The list is mutable until
+ FrozenList.freeze is called, after which list modifications raise
+ RuntimeError.
+
+Package: python3-idna
+Version: 3.6-r2
+Depends: libc, python3-light, python3-codecs
+Source: feeds/packages/lang/python/python-idna
+SourceName: python-idna
+License: BSD-3-Clause
+LicenseFiles: LICENSE.md
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/kjd/idna
+Maintainer: Jeffery To <jeffery.to@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 266240
+Filename: python3-idna_3.6-r2_aarch64_cortex-a72.ipk
+Size: 70872
+SHA256sum: 9d997932be10a8e2e7990da0dd16b0056030b5af3b982234cc3df17b046bc6b5
+Description:  A library to support the Internationalised Domain Names in Applications
+ (IDNA) protocol as specified in RFC 5891. This version of the protocol
+ is often referred to as "IDNA2008" and can produce different results
+ from the earlier standard from 2003.
+
 Package: python3-light
 Version: 3.11.14-r1
 Depends: libc, python3-base, libbz2-1.0, zlib
@@ -2682,6 +2862,25 @@ Description:  Python is an interpreted, interactive, object-oriented programming
  
  This package contains the lzma module.
 
+Package: python3-multidict
+Version: 6.0.4-r1
+Depends: libc, python3-light
+Source: feeds/packages/lang/python/python-multidict
+SourceName: python-multidict
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/aio-libs/multidict
+Maintainer: Josef Schlehofer <pepe.schlehofer@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 143360
+Filename: python3-multidict_6.0.4-r1_aarch64_cortex-a72.ipk
+Size: 40131
+SHA256sum: 1cc3da76600793c2a7d81c15891f1525c8a9f97341c5b738b4a21bdb456da4a9
+Description:  Multidict is dict-like collection of key-value pairs where key might be
+ occurred more than once in the container.
+
 Package: python3-multiprocessing
 Version: 3.11.14-r1
 Depends: libc, python3-light
@@ -2741,6 +2940,29 @@ Description:  Python is an interpreted, interactive, object-oriented programming
  Unix variants including Linux and macOS, and on Windows.
  
  This package contains the ncurses module.
+
+Package: python3-numpy
+Version: 2.2.1-r1
+Depends: libc, python3, libstdcpp6
+Source: feeds/packages/lang/python/numpy
+SourceName: numpy
+License: BSD-3-Clause
+LicenseFiles: LICENSE.txt
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://www.numpy.org/
+CPE-ID: cpe:/a:numpy:numpy
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 40570880
+Filename: python3-numpy_2.2.1-r1_aarch64_cortex-a72.ipk
+Size: 12464676
+SHA256sum: ba42337aa42329f1987b1f38a7a18d6730b42e9fc4dc5a5c1e627bc4f122d5c3
+Description:  NumPy is the fundamental package for array computing with Python.
+ 
+ By default, this package is built without some modules.
+ For some modules to be available, the INSTALL_GFORTRAN symbol needs
+ to be enabled in the OpenWrt core/toolchain.
 
 Package: python3-openssl
 Version: 3.11.14-r1
@@ -2982,6 +3204,24 @@ Description:  Python is an interpreted, interactive, object-oriented programming
  
  This package contains the XML modules.
 
+Package: python3-yarl
+Version: 1.9.2-r1
+Depends: libc, python3-light, python3-multidict, python3-urllib, python3-idna
+Source: feeds/packages/lang/python/python-yarl
+SourceName: yarl
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1766058532
+URL: https://github.com/aio-libs/yarl
+Maintainer: Josef Schlehofer <pepe.schlehofer@gmail.com>
+Architecture: aarch64_cortex-a72
+Installed-Size: 204800
+Filename: python3-yarl_1.9.2-r1_aarch64_cortex-a72.ipk
+Size: 69710
+SHA256sum: 2ce0227dc2542d336069d67379906672766b211df339d5bc3eae29039794fd18
+Description:  Yet another URL library
+
 Package: python3
 Version: 3.11.14-r1
 Depends: libc, python3-light, python3-asyncio, python3-cgi, python3-cgitb, python3-codecs, python3-ctypes, python3-dbm, python3-decimal, python3-distutils, python3-email, python3-logging, python3-lzma, python3-multiprocessing, python3-ncurses, python3-openssl, python3-pydoc, python3-readline, python3-sqlite3, python3-unittest, python3-urllib, python3-uuid, python3-xml
@@ -3124,8 +3364,8 @@ Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 9830400
 Filename: runc_1.1.14-r1_aarch64_cortex-a72.ipk
-Size: 3446358
-SHA256sum: 3db11f4c27e1de9e04e3eaa04d103422754d895be25558d1a8796c38d85614d4
+Size: 3446252
+SHA256sum: ded6c9867b23e6977cf05d51c4d0ae19cf33b65b26135354a2e3eb94065d7bfc
 Description:  runc is a CLI tool for spawning and running containers according to the OCI specification.
 
 Package: tini

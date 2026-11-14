@@ -146,8 +146,8 @@ Maintainer: OpenWrt LuCI community
 Architecture: aarch64_cortex-a53
 Installed-Size: 573440
 Filename: luci-base_git-25.233.06936-53e6515_aarch64_cortex-a53.ipk
-Size: 132014
-SHA256sum: 577495ae9c9275c9762be7f9a280851bdf182cc7e6d291535eb72c6fe966f004
+Size: 132018
+SHA256sum: 69c2c29cd3ab5031f6ed3b499aa1f66e461867b5a98dec923762db8471ee55c3
 Description:  LuCI core runtime
 
 Package: luci-compat
@@ -416,22 +416,6 @@ Size: 3045
 SHA256sum: cf4947731afcc8fa79e18659a7a0552639f943526afa9d8dfb860a3dd00b148f
 Description:  Support for PPP/PPPoE/PPPoA/PPtP
 
-Package: luci-proto-relay
-Version: git-25.233.06936-53e6515
-Depends: libc, relayd
-Source: feeds/luci/protocols/luci-proto-relay
-SourceName: luci-proto-relay
-Section: luci
-SourceDateEpoch: 1755741336
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 10240
-Filename: luci-proto-relay_git-25.233.06936-53e6515_all.ipk
-Size: 2482
-SHA256sum: 3d4debdc968084a7af259b709567bb3acb136db6ad41ef235cd57973a3b3f7a1
-Description:  Support for relayd pseudo bridges
-
 Package: luci-proto-vxlan
 Version: git-25.233.06936-53e6515
 Depends: libc, vxlan
@@ -461,8 +445,8 @@ Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 81920
 Filename: luci-theme-bootstrap_git-25.233.06936-53e6515_all.ipk
-Size: 16954
-SHA256sum: 552c809f3082a1936b06a866c505e6ce99775b5a7a69073a596ebf2b571ef88d
+Size: 16959
+SHA256sum: 93df5028f7945d3082e83b4d5ab4d6b0f40afb0f7bffa42c84d5afe9a453a330
 Description:  Bootstrap Theme (default)
 
 Package: luci

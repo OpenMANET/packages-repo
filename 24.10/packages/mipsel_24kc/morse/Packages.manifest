@@ -1,20 +1,3 @@
-Package: dpp-handler
-Version: 3
-Depends: libc, wpa_supplicant_s1g, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-math, ucode-mod-uloop
-Source: feeds/morse/features/dpp-handler
-SourceName: dpp-handler
-Section: net
-SourceDateEpoch: 1784566081
-Maintainer: Morse Micro
-Architecture: mipsel_24kc
-Installed-Size: 71680
-Filename: dpp-handler_3_mipsel_24kc.ipk
-Size: 17432
-SHA256sum: d0cbf144ca62716add47c2bf2ef58d147ab803059ad243eaa38f9b900180a7d8
-Description:  This package adds a ubus handler for DPP related
- actions (push button to initiate, and set UCI config if successful). It's currently
- somewhat tied to preferring S1G DPP-PB over other things.
-
 Package: morse-board-config-hotplug-model
 Version: mm8108-2.0.0-r1
 Depends: libc, morse-board-config

@@ -1,31 +1,3 @@
-Package: camera-onvif-server
-Version: v_0_7-r3
-Depends: libc, mediamtx, libcamera, libstdcpp6, libpthread
-License: GPL-2.0
-Section: multimedia
-Architecture: aarch64_cortex-a72
-Installed-Size: 3563520
-Filename: camera-onvif-server_v_0_7-r3_aarch64_cortex-a72.ipk
-Size: 701677
-SHA256sum: f3167994b45b0c7cf0255674e56644e8ddf37aae0f3867745923f510b1762fe2
-Description:  Provides auto-detection and configuration of a camera via ONVIF.
- 
- Currently this package only supports Raspberry Pi cameras via mediamtx
- (which in turn relies on libcamera).
-
-Package: dpp-handler
-Version: 3
-Depends: libc, wpa_supplicant_s1g, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-math, ucode-mod-uloop
-Section: net
-Architecture: aarch64_cortex-a72
-Installed-Size: 71680
-Filename: dpp-handler_3_aarch64_cortex-a72.ipk
-Size: 17439
-SHA256sum: e4e13878992928ae73be6c9a63c56c322f789de241fea4278a9ff41a23e06e8c
-Description:  This package adds a ubus handler for DPP related
- actions (push button to initiate, and set UCI config if successful). It's currently
- somewhat tied to preferring S1G DPP-PB over other things.
-
 Package: gst1-mod-rtspclientsink
 Version: 1.20.5-r1
 Depends: libc, libgst1rtspserver
@@ -114,14 +86,14 @@ SHA256sum: 2afd4c0f33e6f81895f49d0cd34dba0ccf952a57172e89608036339d9f6f4b17
 Description:  Morse Boot Info Prints
 
 Package: morse-bundle
-Version: 2
+Version: 3
 Depends: libc, gpiod-tools, ucode
 Section: net
 Architecture: aarch64_cortex-a72
 Installed-Size: 61440
-Filename: morse-bundle_2_aarch64_cortex-a72.ipk
-Size: 12134
-SHA256sum: 01b77bd90fb040b68320cfba708da931f7d3414e06cfe76207a527d81ff5b83d
+Filename: morse-bundle_3_aarch64_cortex-a72.ipk
+Size: 11479
+SHA256sum: 71e119b719df908b47e4c7498e2e27cd62dfacd5f1d3b5e5981be65c93a4bf9e
 Description:  This package contains minor config/scripts adaptations for
  morse releases.
 
