@@ -7,8 +7,8 @@ URL: https://github.com/OpenMANET/adsbcot
 Architecture: mipsel_24kc
 Installed-Size: 92160
 Filename: adsbtocot_9.0.1-r2_mipsel_24kc.ipk
-Size: 29236
-SHA256sum: 4d2065072bb4fd9a19edadbcc5236a9ce8e46804e38ee7fa0b7bd1e8ed501d4d
+Size: 29245
+SHA256sum: f1f531e892831758a8ade39559927231adcbeb6aa20692748a637f4b68c669b9
 Description:  Forward dump1090 ADS-B tracks to CoT/TAK using ADSBCOT.
  Shares target-built Python dependencies with AISCOT.
 
@@ -21,8 +21,8 @@ URL: https://www.open-mesh.org/
 Architecture: mipsel_24kc
 Installed-Size: 215040
 Filename: alfred_2025.5-r1_mipsel_24kc.ipk
-Size: 30127
-SHA256sum: c3ed6d7337d64459fc839306fab47cf919fae7dcdea55f388aa13c6911b945cc
+Size: 30141
+SHA256sum: 58d3088ac14816bbe657b2dc42e18b20b493087923df9b32506de3ecfcef936d
 Description:  alfred is a user space daemon for distributing arbitrary local information
  over the mesh/network in a decentralized fashion. This data can be anything
  which appears to be useful - originally designed to replace the batman-adv
@@ -47,8 +47,8 @@ CPE-ID: cpe:/a:avahi:avahi
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: avahi-daemon-service-http_0.8-r8_mipsel_24kc.ipk
-Size: 1543
-SHA256sum: 6f795245c36c953342c712713b98ecbecee881b26ba7d0c24d99499c4d9dc3dd
+Size: 1541
+SHA256sum: 0fa1d6390ec7a416293423b9a2708d3456abe000efa4704174bfdabc4308a629
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -71,8 +71,8 @@ CPE-ID: cpe:/a:avahi:avahi
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: avahi-daemon-service-ssh_0.8-r8_mipsel_24kc.ipk
-Size: 1521
-SHA256sum: 8a4f991e355db4952c7f59513b371c26b48fe1e4510ba8e9a630dde11e520963
+Size: 1518
+SHA256sum: 106172754397c2ba9f244842035b3aa890549bdbae19adcf7e23fc369d5cbf0e
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -96,8 +96,8 @@ CPE-ID: cpe:/a:avahi:avahi
 Architecture: mipsel_24kc
 Installed-Size: 143360
 Filename: avahi-dbus-daemon_0.8-r8_mipsel_24kc.ipk
-Size: 37597
-SHA256sum: 7a5e165c21b7b84568808bb2952da5df6a665eb96b088c23549e0cddfd0b26a1
+Size: 37593
+SHA256sum: fec76323099fc585f35c43f02b949f318394c93687e34519cce1669e36d17fc2
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -120,8 +120,8 @@ CPE-ID: cpe:/a:avahi:avahi
 Architecture: mipsel_24kc
 Installed-Size: 604160
 Filename: avahi-utils_0.8-r8_mipsel_24kc.ipk
-Size: 44726
-SHA256sum: a9dad08de5533664cfbf20fbe2ee22b8e17da73e2de158eea59b2c5a49fea5a6
+Size: 44837
+SHA256sum: 08b0537a1e079b9b381a648f331220c5794965c759de5e10deb28f0889320213
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -138,7 +138,7 @@ Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  For more information please see the avahi documentation.
 
 Package: batctl-full
-Version: 2025.4-r2
+Version: 2026.4-r1
 Depends: libc, libnl-tiny1, librt
 Provides: batctl
 Alternatives: 300:/usr/sbin/batctl:/usr/libexec/batctl-full
@@ -147,25 +147,25 @@ Section: net
 URL: https://www.open-mesh.org/
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: batctl-full_2025.4-r2_mipsel_24kc.ipk
-Size: 44185
-SHA256sum: 99e921c6af4c3d88b8d1173f17fc8d3a00ae86cfea3b95c734c03cfd8e085dcf
+Filename: batctl-full_2026.4-r1_mipsel_24kc.ipk
+Size: 38443
+SHA256sum: df7891d4ac16e31130cc1f782dda2d0a50cae27e6a285509b30a2d34775e9df8
 Description:  batctl is a more intuitive managment utility for B.A.T.M.A.N.-Advanced.
  It is an easier method for configuring batman-adv and provides some
  additional tools for debugging as well. This package builds
- version 2025.4 of the user space utility.
+ version 2026.4 of the user space utility.
  Subcommands for configuration, online and offline debugging are enabled.
 
 Package: bsp-common
-Version: 1.0-r6
+Version: 1.0-r7
 Depends: libc
 License: GPLv2
 Section: utils
 Architecture: mipsel_24kc
-Installed-Size: 20480
-Filename: bsp-common_1.0-r6_mipsel_24kc.ipk
-Size: 4942
-SHA256sum: 259586d9bece73c27f606d24c0c14dbac96b4d9ea7a46a756e5f2ec6e5e7fe5c
+Installed-Size: 30720
+Filename: bsp-common_1.0-r7_mipsel_24kc.ipk
+Size: 5386
+SHA256sum: 7e77da3b7d283a928088cf1319550f9080a5a39d7f21bce2c814b316ea2222b5
 Description:  This package provides common board support files for OpenMANET boards.
 
 Package: bsp-halowlink2
@@ -176,8 +176,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: bsp-halowlink2_1.0-r2_mipsel_24kc.ipk
-Size: 2040
-SHA256sum: 1a5f57812d2a570ca6c730d8e24397242389bd59da125ab3fefbaa4f6a886666
+Size: 2043
+SHA256sum: d5c4302fc759f2645d6dc9346c075f9c9bc0411f7745dec2a8c95fe221c8926e
 Description:  This package provides board support for the MorseMicro HaLow Link 2
  (morse,artini / MT7621). Includes:
  - Default channel 28 (916 MHz, 8 MHz BW) and BCF selection
@@ -185,15 +185,15 @@ Description:  This package provides board support for the MorseMicro HaLow Link 
  Note: Chip firmware (mm8108b2-rl.bin) is provided by mm8108-firmware
 
 Package: hostapd_s1g
-Version: mm8108-2.0.0-r5
-Depends: libc, kmod-dot11ah, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
+Version: mm8108-2.0.0-r7
+Depends: libc, kmod-mac80211, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1372160
-Filename: hostapd_s1g_mm8108-2.0.0-r5_mipsel_24kc.ipk
-Size: 680577
-SHA256sum: 33055bba95e49309e680735296d53c174895106c734a373df6f83368266ca5cc
+Filename: hostapd_s1g_mm8108-2.0.0-r7_mipsel_24kc.ipk
+Size: 680733
+SHA256sum: 834243148efda389cd4f81953bbe961252734cf8b93ba13c9c8d17ee0a2bd8e0
 Description:  This package contains a full featured Morse Micro patched
  Authenticator.
 
@@ -207,8 +207,8 @@ CPE-ID: cpe:/a:avahi:avahi
 Architecture: mipsel_24kc
 Installed-Size: 71680
 Filename: libavahi-client_0.8-r8_mipsel_24kc.ipk
-Size: 16795
-SHA256sum: f3baaeaf4d542289eb7574795154d0127d7ac3534e9f54330c6074b03f80ca84
+Size: 16796
+SHA256sum: 5860209f16772cca54c4b2dbc660308589e8cb75ccbd1ae587eb16ba2a760961
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -235,8 +235,8 @@ CPE-ID: cpe:/a:avahi:avahi
 Architecture: mipsel_24kc
 Installed-Size: 215040
 Filename: libavahi-dbus-support_0.8-r8_mipsel_24kc.ipk
-Size: 65047
-SHA256sum: b8ec1a028a3a8b8ceb806de97772294ddcdf38adc44fb7ec89ae3ceb3375fea0
+Size: 65062
+SHA256sum: d3f9cd3af770ebe0ec27659ed2b520ad50d24c0d65b8598b6a7e5bd9311a2de2
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -263,7 +263,7 @@ Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  libavahi-client or avahi-utils.
 
 Package: libgps30
-Version: 3.25-r4
+Version: 3.25-r5
 Depends: libc, libusb-1.0-0
 Provides: libgps
 License: BSD-3-Clause
@@ -273,9 +273,9 @@ ABIVersion: 30
 CPE-ID: cpe:/a:gpsd_project:gpsd
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: libgps30_3.25-r4_mipsel_24kc.ipk
-Size: 59895
-SHA256sum: 6feda57ad5c6a53c79210a66a5c4d25e564bd8484abd32ea1b96b67813b606f8
+Filename: libgps30_3.25-r5_mipsel_24kc.ipk
+Size: 59859
+SHA256sum: 09fe326cacf63fb72043a0a8b64bcfd5dfee8b2126f7e5c32825566949051a38
 Description:  gpsd is a userland daemon acting as a translator between GPS and AIS receivers
  and their clients. gpsd listens on port 2947 for clients requesting
  position/time/velocity information.  The receivers are expected to generate
@@ -286,167 +286,192 @@ Description:  gpsd is a userland daemon acting as a translator between GPS and A
  This package contains the libgps library.
 
 Package: libwpa_client_s1g
-Version: mm8108-2.0.0-r2
+Version: mm8108-2.0.0-r4
 Depends: libc, wpa_supplicant_s1g
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 71680
-Filename: libwpa_client_s1g_mm8108-2.0.0-r2_mipsel_24kc.ipk
-Size: 14190
-SHA256sum: 71b9753991f8ba3e717c22dfbbfab0b363d592f9dcf0709daf4a450e03428364
+Filename: libwpa_client_s1g_mm8108-2.0.0-r4_mipsel_24kc.ipk
+Size: 14197
+SHA256sum: 8b46bee39d487f20038a701840bf71b149d771157280f8a74d1cc4eb43f66b03
 Description:  wpa_supplicant_s1g client library
 
 Package: luci-app-ekhwizards
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base, luci-app-morseconfig
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 153600
-Filename: luci-app-ekhwizards_git-26.317.82360-22fef8b_all.ipk
-Size: 22505
-SHA256sum: 8f2614d30a49d1cd1da0f254013a7c4b3d634d89d3e60485cb6bffd4a6f08332
+Filename: luci-app-ekhwizards_git-26.360.69142-653def2_all.ipk
+Size: 22500
+SHA256sum: 0c853dcd8245b695d4b5fbda77cb73ea8e24439c9d9576f69c64767bc5519517
 Description:  LuCI Wizards for HaLow evaluation kits
 
 Package: luci-app-morseconfig
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base, libiwinfo20250326, libiwinfo-lua, luci-lib-morseui, netifd-morse, morse-regdb, qrencode
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 522240
-Filename: luci-app-morseconfig_git-26.317.82360-22fef8b_all.ipk
-Size: 118532
-SHA256sum: 0740e81d837479ff69f96fa1c0442e1a33e866d929562d803fa4b2ffadbe34a6
+Filename: luci-app-morseconfig_git-26.360.69142-653def2_all.ipk
+Size: 118543
+SHA256sum: 8b08814a1bafdfc0ac04fcb1cdc3fa69c046fd5cd8827eec729a41a4f8854e20
 Description:  LuCI Morse Configuration
 
 Package: luci-lib-morseui
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 30720
-Filename: luci-lib-morseui_git-26.317.82360-22fef8b_all.ipk
-Size: 6828
-SHA256sum: 1756cfb5eacb4aaa407e202fc0abba03000c3b9bd655421001bc27601c5c0c55
+Filename: luci-lib-morseui_git-26.360.69142-653def2_all.ipk
+Size: 6835
+SHA256sum: 9e0ea6a43bb1b36a8f10a3bf799343c84d32f48942191211d8335baba3b422a4
 Description:  LuCI Morse UI Library
 
 Package: luci-lib-vivagraphjs
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc
 Section: luci
 URL: https://github.com/anvaka/VivaGraphJS/
 Architecture: all
 Installed-Size: 71680
-Filename: luci-lib-vivagraphjs_git-26.317.82360-22fef8b_all.ipk
+Filename: luci-lib-vivagraphjs_git-26.360.69142-653def2_all.ipk
 Size: 22407
-SHA256sum: 3dbfa897ccca1365044fbaf40e4415b0d09db4ce6462f8b339771560119404d9
+SHA256sum: 7a5bed09c2de9cd249f5f3922be2b288ea48fb251be9ce5e94bbd9d488949599
 Description:  minified VivaGraphJS javascript library
 
 Package: luci-mod-home
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base, libiwinfo20250326, luci-app-morseconfig, luci-lib-vivagraphjs, morse-mode
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 71680
-Filename: luci-mod-home_git-26.317.82360-22fef8b_all.ipk
-Size: 17026
-SHA256sum: e10a5c5d2ee1393e5aa1597a27a4a0547a8e51ac1a27b275bc8f0934fabbdf7f
+Filename: luci-mod-home_git-26.360.69142-653def2_all.ipk
+Size: 17029
+SHA256sum: 464af9ea79d5d5bdeccad5bf97ef44e23af4e79f91ab8cebcc8af628b8c7ef8b
 Description:  LuCI Home
 
 Package: luci-theme-openmanetargon
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, morse-mode, luci-lua-runtime
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 1157120
-Filename: luci-theme-openmanetargon_git-26.317.82360-22fef8b_all.ipk
-Size: 991334
-SHA256sum: 653caff8c02748bbb4831252abf24b611c10cfd7f1a4bbc37864e1aa5693f1ff
+Filename: luci-theme-openmanetargon_git-26.360.69142-653def2_all.ipk
+Size: 991346
+SHA256sum: cda01d4843cf3b2eeda9349734ce40a477bb0b3931cffffc8a7faed9330c3af4
 Description:  LuCI OpenMANET Argon Theme
 
 Package: mm8108-firmware
-Version: 2.0.0-r1
+Version: 2.2.3-r1
 Depends: libc
 Section: firmware
 URL: https://github.com/MorseMicro/morse-firmware.git
 Architecture: mipsel_24kc
-Installed-Size: 501760
-Filename: mm8108-firmware_2.0.0-r1_mipsel_24kc.ipk
-Size: 250973
-SHA256sum: cf3800aa8ac02242cbf2ee31c7486c5e7545272d0a2a8a6d21503e3698cb4adf
+Installed-Size: 522240
+Filename: mm8108-firmware_2.2.3-r1_mipsel_24kc.ipk
+Size: 260326
+SHA256sum: 34dd83652dab42e65dd818e8dac80b8eef1c484dd6b0a4d15db50503174323c6
 Description:  Morse Micro mm8108 WIFI HaLow firmware
 
 Package: morse-copy-coredump
-Version: 2
-Depends: libc, kmod-dot11ah
+Version: 3
+Depends: libc, kmod-mac80211
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: morse-copy-coredump_2_mipsel_24kc.ipk
-Size: 1520
-SHA256sum: aa38429ff80ac8b452a179f2db3040c15d338aeeb0356cf7fe48b0955a0ca6c4
+Filename: morse-copy-coredump_3_mipsel_24kc.ipk
+Size: 1524
+SHA256sum: 0fbc7caa0e0963e8dac403a7c90a0f8a1f7cee37ea65ec7a9ed06fe47c81a8a5
 Description:  Copy morse driver coredumps from sysfs to /var/log
  when they appear (detected via hotplug).
 
 Package: morsecli
-Version: mm8108-2.0.0-r7
-Depends: libc, kmod-dot11ah, libnl200, libusb-1.0-0
+Version: mm8108-2.0.0-r8
+Depends: libc, kmod-mac80211, libnl200, libusb-1.0-0
 License: GPLv2
 Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: morsecli_mm8108-2.0.0-r7_mipsel_24kc.ipk
-Size: 58571
-SHA256sum: c2a57fbfb540c532aad8482ec4428f91c4bd7dc00bb25de8b3b27af3430fbaf8
+Filename: morsecli_mm8108-2.0.0-r8_mipsel_24kc.ipk
+Size: 58584
+SHA256sum: 0ca1231a5461cb058b930fa09d892f4a40ade07fd54c976c0af4c5aefb28308e
 Description:  Morse Micro WIFI HaLow driver command line tool
 
 Package: netifd-morse
-Version: 2
-Depends: libc, kmod-dot11ah, morse-regdb, wpa_supplicant_s1g, hostapd_s1g, morsecli
+Version: 6
+Depends: libc, kmod-mac80211, morse-regdb, wpa_supplicant_s1g, hostapd_s1g, morsecli
 License: GPLv2
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: netifd-morse_2_mipsel_24kc.ipk
-Size: 33284
-SHA256sum: 42539e89eede6f20f2485d53a78c2826516662042e97199c0878eabe09b1799c
+Filename: netifd-morse_6_mipsel_24kc.ipk
+Size: 33339
+SHA256sum: 667c8f85e076aed3d1839237e4a536ee82821b2022efad73206e62aadc11c8d5
 Description:  Morse Micro HaLow support for netifd
 
 Package: openmanet-morse-stack
-Version: 1.0-r1
-Depends: libc, netifd-morse, morse-mode, morse-boot-prints, morse-regdb, morsecli, hostapd_s1g, wpa_supplicant_s1g, libwpa_client_s1g, smart_manager, morse-copy-coredump, morse-bundle, morse-button, morse-leds, morse_mesh11sd, morse-board-config, morse-board-config-hotplug-model, luci-lib-morseui, luci-lib-vivagraphjs, luci-app-morseconfig, luci-app-ekhwizards, luci-mod-home, luci-theme-openmanetargon
+Version: 1.0-r2
+Depends: libc, netifd-morse, morse-mode, morse-boot-prints, morse-regdb, morsecli, hostapd_s1g, wpa_supplicant_s1g, libwpa_client_s1g, smart_manager, morse-copy-coredump, morse-bundle, morse-button, morse-leds, openmanet_mesh11sd, morse-board-config, morse-board-config-hotplug-model, luci-lib-morseui, luci-lib-vivagraphjs, luci-app-morseconfig, luci-app-ekhwizards, luci-mod-home, luci-theme-openmanetargon
 License: Apache-2.0
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: openmanet-morse-stack_1.0-r1_mipsel_24kc.ipk
-Size: 1098
-SHA256sum: 686fbc24c60457b0c5268bfabec541d6bc368a4f941b457dc38bf3421ceb1712
+Filename: openmanet-morse-stack_1.0-r2_mipsel_24kc.ipk
+Size: 1105
+SHA256sum: f945f2fd8bc9cd0a28f19ac56a8d66c6ffa293ffc528036192b34b5bfb68947e
 Description:  Meta-package selecting the complete radio-agnostic Morse Micro HaLow
  userspace and LuCI stack used on all OpenMANET boards. Enabled once in
  boards/common/openmanet_diffconfig via
  CONFIG_PACKAGE_openmanet-morse-stack=y.
 
+Package: openmanet_mesh11sd
+Version: 1.2.0-r1
+Depends: libc, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-nl80211
+Conflicts: morse_mesh11sd
+Provides: mesh11sd
+License: GPL-2.0-or-later
+Section: net
+URL: https://github.com/opennds/mesh11sd
+Architecture: all
+Installed-Size: 30720
+Filename: openmanet_mesh11sd_1.2.0-r1_all.ipk
+Size: 7790
+SHA256sum: 1c8aa6f155f991a3dcfb4129e55c28a4d4bb8bc923a63b7f8c960e2af9e33777
+Description:  Mesh11sd is a dynamic parameter configuration daemon for 802.11s mesh networks.
+ It was originally designed to leverage 802.11s mesh networking at Captive Portal venues.
+ This is the open source version and it enables easy and automated mesh network operation with multiple mesh nodes.
+ It allows all mesh parameters supported by the wireless driver to be set in the uci config file.
+ Settings take effect immediately without having to restart the wireless network.
+ Default settings give rapid and reliable layer 2 mesh convergence.
+ Without mesh11sd, many mesh parameters cannot be set in the uci wireless config file as the mesh interface must be up before the parameters can be set.
+ Some of those that are supported, would fail to be implemented when the network is (re)started resulting in errors or dropped nodes.
+ The mesh11sd daemon dynamically checks configured parameters and sets them as required.
+ This version does not require a Captive Portal to be running.
+ The modified openmanet_mesh11sd would allow reconfiguring the wpa supplicant everytime there is 11sMesh config modification.
+
 Package: openmanetd
-Version: 1.4.0-r1
+Version: main-r22
 Depends: libc, kmod-batman-adv, alfred, libnl-tiny1, librt, libopus, libevdev, alsa-lib, kmod-usb-core, kmod-usb-audio, kmod-sound-core, libopusfile, hidapi, libpam
 License: MIT
 Section: utils
 Architecture: mipsel_24kc
-Installed-Size: 44093440
-Filename: openmanetd_1.4.0-r1_mipsel_24kc.ipk
-Size: 12608281
-SHA256sum: 573e443edc820824fe69c74915f9d064dfbea0dbd289d5c86bf7021dd2f172bb
+Installed-Size: 45864960
+Filename: openmanetd_main-r22_mipsel_24kc.ipk
+Size: 12974476
+SHA256sum: ad71b7ac89d5a238453d45e74ffc86e2fcb5afecbde51a570be00fe4c011d14b
 Description:  A management application for openmanetd written in Go.
  Includes:
  - comms: A multicast push-to-talk voice application written in Go using PortAudio, Opus, and evdev.
@@ -460,8 +485,8 @@ URL: https://github.com/snstac/aircot
 Architecture: mipsel_24kc
 Installed-Size: 2109440
 Filename: python3-aircot_4.0.2-r1_mipsel_24kc.ipk
-Size: 267935
-SHA256sum: 0db649de2dda9bb95cef4f401c5e04cf88cf845833001dbc694205edff2f680e
+Size: 267956
+SHA256sum: f8a2145af1bd2c4bce238a67997d0ca82e0c2c23a8ee2f9d0d3028e5ca42769c
 Description:  Aircraft classification for TAK
 
 Package: python3-pytak
@@ -473,8 +498,8 @@ URL: https://pypi.org/project/pytak/
 Architecture: mipsel_24kc
 Installed-Size: 358400
 Filename: python3-pytak_7.6.1-r1_mipsel_24kc.ipk
-Size: 138655
-SHA256sum: a3e10ccd02aa23b03cd151b5e91f889707497a6a66b0d74d2a5f60dd1eb4cd8b
+Size: 138671
+SHA256sum: 900eee2001025d7d28d9b97448a146a5e768b7e08edbaacd5e3df7c58593a334
 Description:  Python Team Awareness Kit interface
 
 Package: python3-websockets10
@@ -487,20 +512,20 @@ URL: https://github.com/python-websockets/websockets
 Architecture: mipsel_24kc
 Installed-Size: 491520
 Filename: python3-websockets10_10.4-r1_mipsel_24kc.ipk
-Size: 149192
-SHA256sum: 668ddb94529dfb2003aa1892a0f4017de306c60e8d69790b00fc3dd7c5368964
+Size: 149204
+SHA256sum: e06904d81872167170877b9f1b9699170146f7ad5baf769e508445e83e616e21
 Description:  WebSocket protocol library (ADSBCOT compatible)
 
 Package: smart_manager
-Version: mm8108-2.0.0-r3
-Depends: libc, kmod-dot11ah, libnl200, libpthread, libconfig11, hostapd_s1g
+Version: mm8108-2.0.0-r4
+Depends: libc, kmod-mac80211, libnl200, libpthread, libconfig11, hostapd_s1g
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 225280
-Filename: smart_manager_mm8108-2.0.0-r3_mipsel_24kc.ipk
-Size: 53655
-SHA256sum: c201c3f8cef3338d1e97cee7a8e66e0b8f2a6e4098579466cbd982524ccd5e65
+Filename: smart_manager_mm8108-2.0.0-r4_mipsel_24kc.ipk
+Size: 53733
+SHA256sum: 7598d32e5bdce2bc9b43c237361ed09796eeb7b7a110df96c6aa26d1e1e94f5f
 Description:  Morse Micro HaLow DCS Smart Manager
 
 Package: tailscale
@@ -514,20 +539,20 @@ CPE-ID: cpe:/a:tailscale:tailscale
 Architecture: mipsel_24kc
 Installed-Size: 29880320
 Filename: tailscale_1.94.1-r1_mipsel_24kc.ipk
-Size: 9656721
-SHA256sum: 500a00f0ae5dddfd34b6771f7d39fa33c2f102913cbb4ae1259fd2e8fced31d2
+Size: 9656482
+SHA256sum: a6f33df64f7be2a7906d284316cd21c944d2e97560502e5bbbff410314a79e64
 Description:  It creates a secure network between your servers, computers,
  and cloud instances. Even when separated by firewalls or subnets.
 
 Package: wpa_supplicant_s1g
-Version: mm8108-2.0.0-r2
-Depends: libc, kmod-dot11ah, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
+Version: mm8108-2.0.0-r4
+Depends: libc, kmod-mac80211, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1996800
-Filename: wpa_supplicant_s1g_mm8108-2.0.0-r2_mipsel_24kc.ipk
-Size: 993300
-SHA256sum: 3647e1127238462f9efa79ade8f0f14799a888c09b9c6184b97b7d74702e2d5a
+Filename: wpa_supplicant_s1g_mm8108-2.0.0-r4_mipsel_24kc.ipk
+Size: 993534
+SHA256sum: 85cb8adcde1cbc0c7edded5309230728eba989537a4f4058555311d0c45a971d
 Description:  Morse Micro HaLow wpa_supplicant
 

@@ -97,8 +97,8 @@ Maintainer: OpenWrt LuCI community
 Architecture: mipsel_24kc
 Installed-Size: 573440
 Filename: luci-base_git-25.233.06936-53e6515_mipsel_24kc.ipk
-Size: 130752
-SHA256sum: 52f25417333e906597e3ea7f4af3b878919f2cba7d5ef0f7132920ba19573850
+Size: 130750
+SHA256sum: 9ae97ffd3220b5b5a00d8cfc8a59d0b72e1e54d60a78b93c7238d933d7b4f008
 Description:  LuCI core runtime
 
 Package: luci-lib-base

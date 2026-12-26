@@ -64,6 +64,62 @@ Size: 25278
 SHA256sum: c823ef1805f01c79d80a6eb9f645ab5ce84c8a47d21a72f938fada257dac2cfc
 Description:  ARP scanner
 
+Package: bluez-daemon
+Version: 5.72-r2
+Depends: libc, bluez-libs, bluez-utils, bluez-utils-extra, glib2, libncurses6, libreadline8, dbus, libical
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.bluez.org/
+CPE-ID: cpe:/a:bluez:bluez
+Architecture: aarch64_cortex-a72
+Installed-Size: 2242560
+Filename: bluez-daemon_5.72-r2_aarch64_cortex-a72.ipk
+Size: 848279
+SHA256sum: 794a7d91d5e63b882af688fef900e6bf8019035b9cc52db8aa04132e3d70febe
+Description:  Bluetooth daemon
+
+Package: bluez-libs
+Version: 5.72-r2
+Depends: libc, libpthread, kmod-bluetooth
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.bluez.org/
+CPE-ID: cpe:/a:bluez:bluez
+Architecture: aarch64_cortex-a72
+Installed-Size: 215040
+Filename: bluez-libs_5.72-r2_aarch64_cortex-a72.ipk
+Size: 79587
+SHA256sum: b53045ee64fbae4c2546fdfaa567e0d52b0ba351dcb57f492f6be001130321a8
+Description:  Bluetooth library
+
+Package: bluez-utils-extra
+Version: 5.72-r2
+Depends: libc, bluez-libs, libpthread, librt, glib2, libncurses6, libreadline8, dbus
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.bluez.org/
+CPE-ID: cpe:/a:bluez:bluez
+Architecture: aarch64_cortex-a72
+Installed-Size: 614400
+Filename: bluez-utils-extra_5.72-r2_aarch64_cortex-a72.ipk
+Size: 170392
+SHA256sum: 541de80c9395640fba5597ecd40224b586c6236f5e88fbc4ffa5b6a2cc3c7af0
+Description:  Bluetooth additional utilities
+
+Package: bluez-utils
+Version: 5.72-r2
+Depends: libc, bluez-libs
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.bluez.org/
+CPE-ID: cpe:/a:bluez:bluez
+Architecture: aarch64_cortex-a72
+Installed-Size: 1474560
+Filename: bluez-utils_5.72-r2_aarch64_cortex-a72.ipk
+Size: 383387
+SHA256sum: 2c52fc8a0015e306338c0721ffc55650d0f81828d646996de7c90c5c1523c0ca
+Description:  Bluetooth utilities
+
 Package: bridge
 Version: 1.7.1-r1
 Depends: libc
@@ -109,7 +165,7 @@ SHA256sum: bd51e4cd9abc36baae2e68446e1529f44c98359401eee5a2347c3eb3d161f920
 Description:  This package contains an cgi utility that is useful for up/downloading files
 
 Package: collectd-mod-conntrack
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -117,13 +173,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-conntrack_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 2858
-SHA256sum: d89e932ac27a6a2fd59bca85cce48d52a66be38a2141753c7f11043467e2b100
+Filename: collectd-mod-conntrack_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 2863
+SHA256sum: ce241a666b924d911e137bd635a958ef05f48967d40d6df22f1a4c50c60b2bcb
 Description:  connection tracking table size input plugin
 
 Package: collectd-mod-cpu
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -131,13 +187,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-cpu_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 5083
-SHA256sum: f5926d5efd0ad97f130f884e76bd3867a7de599a29b054eecbbb0846f39ec141
+Filename: collectd-mod-cpu_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 5084
+SHA256sum: 829017ce1201d1ee32aff4e09643aade1d41ca61213ef7cfd7548d3f17529137
 Description:  CPU input plugin
 
 Package: collectd-mod-interface
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -145,13 +201,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-interface_5.12.0-r54_aarch64_cortex-a72.ipk
+Filename: collectd-mod-interface_5.12.0-r56_aarch64_cortex-a72.ipk
 Size: 4843
-SHA256sum: 5709a6fdddb2f47e996ec8bc108a50b9682c295e8999fe96ddffd9f10fd2c426
+SHA256sum: 5369d08c25b3f9e5874d9331c778312d5b05aaaa79a81dba5bccea78dbe8d136
 Description:  network interfaces input plugin
 
 Package: collectd-mod-ipstatistics
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -159,13 +215,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
-Filename: collectd-mod-ipstatistics_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 2858
-SHA256sum: 966e58ea5bcdf98fcf001453f3671f0fc7d4c281c463b761be5223b6301a47d7
+Filename: collectd-mod-ipstatistics_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 2860
+SHA256sum: 062ac4584995dede660ae734dd504fa859a7e5bd41cdd0201c9c2d0f2b1d1e28
 Description:  ipstatistics input plugin
 
 Package: collectd-mod-iwinfo
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd, libiwinfo20250326
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -173,13 +229,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-iwinfo_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 4986
-SHA256sum: 4ed3693358501c95452211b0c089ff61ba80898c40d8aefb76d287fa347317cb
+Filename: collectd-mod-iwinfo_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 4987
+SHA256sum: 4b3edb63e1355dd52fe7d1ba8df3ed3a0323a39d487c015252c6a947fb7be12d
 Description:  libiwinfo wireless statistics plugin
 
 Package: collectd-mod-load
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -187,13 +243,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-load_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 3039
-SHA256sum: daec884b13d2971110afa5c66eb0d03b3141a49440f978ff4b4d0d6b6020330e
+Filename: collectd-mod-load_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 3040
+SHA256sum: 6101eb909ae731e7e65fab97f52ab5a3fcd19f8d994cbdc5587b21ce0c83bdfa
 Description:  system load input plugin
 
 Package: collectd-mod-memory
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -201,13 +257,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-memory_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 3695
-SHA256sum: 0fedceec88e5842ce72d2f3dd62982f9a860da4613cc467b5c85a880065d0975
+Filename: collectd-mod-memory_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 3694
+SHA256sum: 79678311d39ffc9687397bc658bd86dc0eb4b11328b96d1cc8c0d2eb421a4199
 Description:  physical memory usage input plugin
 
 Package: collectd-mod-network
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -215,13 +271,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-network_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 16271
-SHA256sum: 9bab8e9d1028ecd1785a916f643462291f2cda6c4d97ee87d13749323f1ec052
+Filename: collectd-mod-network_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 16272
+SHA256sum: 6de226fe2428715e9951895658bb96a2b664c99f0f693ee9f770c1d7ab3f3e68
 Description:  network input/output plugin
 
 Package: collectd-mod-ping
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd, liboping
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -229,13 +285,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-ping_5.12.0-r54_aarch64_cortex-a72.ipk
+Filename: collectd-mod-ping_5.12.0-r56_aarch64_cortex-a72.ipk
 Size: 6548
-SHA256sum: fbd3c13b52d711bbc1f0d1a9807023826a54da880461328f1ccc3ca58d971dc0
+SHA256sum: 4bf3cd990a4294c276f470d5c9360a5c308037be8c6c6f71fcc727eea28c1d3b
 Description:  ping status input plugin
 
 Package: collectd-mod-rrdtool
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, collectd, librrd1
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -243,13 +299,13 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: collectd-mod-rrdtool_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 12398
-SHA256sum: 9c0ecfffdf9c1195c9f8d2cd0cc6b8a8d15c65a7f06f9679a2a6186a394941f3
+Filename: collectd-mod-rrdtool_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 12402
+SHA256sum: 4816348aa8bc7f723033907b9c2c85117c44b8daa8d0d305dc29e0990f8ba390
 Description:  RRDtool output plugin
 
 Package: collectd
-Version: 5.12.0-r54
+Version: 5.12.0-r56
 Depends: libc, libpthread, zlib, libltdl7, jshn
 License: MIT GPL-2.0-or-later
 Section: utils
@@ -257,9 +313,9 @@ URL: https://collectd.org/
 CPE-ID: cpe:/a:collectd:collectd
 Architecture: aarch64_cortex-a72
 Installed-Size: 317440
-Filename: collectd_5.12.0-r54_aarch64_cortex-a72.ipk
-Size: 95899
-SHA256sum: 74ab917c6c32c84cba289479aed5a5100aabc0dddbbd23ce53b784b67146a698
+Filename: collectd_5.12.0-r56_aarch64_cortex-a72.ipk
+Size: 96034
+SHA256sum: 7281a1e58ab161b325628218401dcafe51f0a2d793e29dec49d83126a93167ca
 Description:  collectd is a small daemon which collects system information periodically
  and provides mechanismns to store the values in a variety of ways.
 
@@ -273,8 +329,8 @@ CPE-ID: cpe:/a:linuxfoundation:containerd
 Architecture: aarch64_cortex-a72
 Installed-Size: 107612160
 Filename: containerd_1.7.22-r1_aarch64_cortex-a72.ipk
-Size: 35178204
-SHA256sum: 17b6a1821e80ccef83cf8dfeab00d23d047aeaa6abd1dd293b9c5cf6d5cabd58
+Size: 35179017
+SHA256sum: a7c5c50cacf272c967573ee58f305fcc97f7e9dcf15077618cb36ec7d154b8a7
 Description:  An industry-standard container runtime with an emphasis on simplicity, robustness and portability
 
 Package: dbus
@@ -313,8 +369,8 @@ URL: https://www.docker.com/
 Architecture: aarch64_cortex-a72
 Installed-Size: 62330880
 Filename: dockerd_27.3.1-r3_aarch64_cortex-a72.ipk
-Size: 20425747
-SHA256sum: 19b577d56467e8c8066d54e4fd673a2c7d082dacaa3ea22f5ee3b2f217980f5c
+Size: 20425271
+SHA256sum: b60f57e8146217185c7d3efd4319987fcd50a479fd9f02fdfaeb19e42a40f74f
 Description:  The Docker CE Engine.
 
 Package: dump1090
@@ -1208,6 +1264,24 @@ Size: 3019
 SHA256sum: 0f6f585c1a3275cd8d15fc4063d1d4c13b50c27effd968fcc3fd8c71b7fda3a4
 Description:  This package contains i2c functionality needed by i2c-tools.
 
+Package: libical
+Version: 3.0.9-r2
+Depends: libc, libpthread
+License: LGPL-2.1-or-later MPL-2.0
+Section: libs
+URL: http://libical.github.io/libical/
+CPE-ID: cpe:/a:libical_project:libical
+Architecture: aarch64_cortex-a72
+Installed-Size: 798720
+Filename: libical_3.0.9-r2_aarch64_cortex-a72.ipk
+Size: 184448
+SHA256sum: 9496314fd7cd1920377e8281354d5be229702dd15384cf81516f4ef4cc916433
+Description:  Libical is an Open Source implementation of the iCalendar protocols and protocol
+ data units. The iCalendar specification describes how calendar clients can
+ communicate with calendar servers so users can store their calendar data and
+ arrange meetings with other users.
+ Libical implements RFC2445, RFC2446 and some of RFC2447.
+
 Package: libiio
 Version: 0.25-r1
 Depends: libc, zlib, libavahi-client, libxml2-16
@@ -1303,6 +1377,20 @@ Filename: libmagic_5.45-r1_aarch64_cortex-a72.ipk
 Size: 290745
 SHA256sum: 75ddcd44c15bdd0c43ad6547ea8f2625e402006566468531601c693a9a726e51
 Description:  File type determination library
+
+Package: libmpg123
+Version: 1.32.6-r1
+Depends: libc, libltdl7
+License: LGPL-2.1-only
+Section: libs
+URL: https://www.mpg123.org
+CPE-ID: cpe:/a:mpg123:mpg123
+Architecture: aarch64_cortex-a72
+Installed-Size: 276480
+Filename: libmpg123_1.32.6-r1_aarch64_cortex-a72.ipk
+Size: 133295
+SHA256sum: b7b81a22775d5ddd6abf80059618c8e5ccc43e3a2c4820ff733e8ddf6a77782f
+Description:  fast console mpeg audio decoder library
 
 Package: libogg0
 Version: 1.3.5-r1
@@ -1504,6 +1592,21 @@ Filename: libseccomp_2.5.5-r1_aarch64_cortex-a72.ipk
 Size: 43867
 SHA256sum: de9bf981d4d7593e150b6112beae9d181a874f47b17e6dd9da2dde34fe8b5bd9
 Description:  This package contains the seccomp library.
+
+Package: libsndfile
+Version: 1.2.2-r1
+Depends: libc, lame-lib, libmpg123
+License: LGPLv2.1
+Section: libs
+URL: https://libsndfile.github.io/libsndfile/
+CPE-ID: cpe:/a:libsndfile_project:libsndfile
+Architecture: aarch64_cortex-a72
+Installed-Size: 471040
+Filename: libsndfile_1.2.2-r1_aarch64_cortex-a72.ipk
+Size: 167633
+SHA256sum: 08653ca9f2d8bb8021eecd0eeef5f91bd99eab00422f5bff7ce2c6da3d17486e
+Description:  libsndfile is a library of C routines for reading and writing files
+ containing sampled audio data.
 
 Package: libsqlite3-0
 Version: 3510100-r1
@@ -2625,9 +2728,23 @@ CPE-ID: cpe:/a:linuxfoundation:runc
 Architecture: aarch64_cortex-a72
 Installed-Size: 9830400
 Filename: runc_1.1.14-r1_aarch64_cortex-a72.ipk
-Size: 3446252
-SHA256sum: ded6c9867b23e6977cf05d51c4d0ae19cf33b65b26135354a2e3eb94065d7bfc
+Size: 3446259
+SHA256sum: 00f28984ffd781ba97564fb1ac1772b4fb93c6d5dde217fd23cbee38c2151dc5
 Description:  runc is a CLI tool for spawning and running containers according to the OCI specification.
+
+Package: sbc
+Version: 2.0-r1
+Depends: libc, libsndfile
+License: LGPL-2.1-or-later
+Section: libs
+URL: http://www.bluez.org
+Architecture: aarch64_cortex-a72
+Installed-Size: 276480
+Filename: sbc_2.0-r1_aarch64_cortex-a72.ipk
+Size: 45027
+SHA256sum: 86e473dc35106cd40dc504084a269d5e1a5368056d53e44b07a7ac894bf042ec
+Description:  Low Complexity Subband Coding for bluetooth audio profiles encoding and decoding.
+ Needed for A2DP support.
 
 Package: tini
 Version: 0.19.0-r2

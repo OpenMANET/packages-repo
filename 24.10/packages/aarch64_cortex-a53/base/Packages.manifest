@@ -793,20 +793,20 @@ SHA256sum: cd9e6d08e5e68efdbf84a924dd1606987407386bb2b334a49daa85d002ecaae2
 Description:  OpenWrt getrandom system helper
 
 Package: hostapd-common
-Version: 2024.09.15~5ace39b0-r2
+Version: 2024.09.15~5ace39b0-r3
 Depends: libc
 Source: feeds/base/network/services/hostapd
 SourceName: hostapd
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1786849244
+SourceDateEpoch: 1798312457
 CPE-ID: cpe:/a:w1.fi:hostapd
 Maintainer: Felix Fietkau <nbd@nbd.name>
 Architecture: aarch64_cortex-a53
 Installed-Size: 20480
-Filename: hostapd-common_2024.09.15~5ace39b0-r2_aarch64_cortex-a53.ipk
-Size: 2709
-SHA256sum: 597e42adbe9b64d81ae65c41ef1db129dfb6162de3e83064ec618025a369d253
+Filename: hostapd-common_2024.09.15~5ace39b0-r3_aarch64_cortex-a53.ipk
+Size: 2706
+SHA256sum: 4c3af9317a2a7df0ff48f22591831d1ca744e8ff43c3a3048b66c8db1801ad29
 Description:  hostapd/wpa_supplicant common support files
 
 Package: ibt-firmware
@@ -3719,8 +3719,8 @@ SHA256sum: c17ffe3afecf91300c6b03718b31da496c46f22e1ef7d60180757425af46c652
 Description:  TI WL18xx firmware
 
 Package: wpad-openssl
-Version: 2024.09.15~5ace39b0-r2
-Depends: hostapd-common (=2024.09.15~5ace39b0-r2), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libopenssl3, libopenssl-legacy
+Version: 2024.09.15~5ace39b0-r3
+Depends: hostapd-common (=2024.09.15~5ace39b0-r3), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libopenssl3, libopenssl-legacy
 Conflicts: hostapd, hostapd-basic, hostapd-basic-openssl, hostapd-basic-wolfssl, hostapd-basic-mbedtls, hostapd-mini, hostapd-openssl, hostapd-wolfssl, hostapd-mbedtls, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad-basic-mbedtls, wpad-mini, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad-basic-mbedtls, wpad-mini
 Provides: hostapd, wpa-supplicant
 Source: feeds/base/network/services/hostapd
@@ -3728,15 +3728,15 @@ SourceName: hostapd
 License: BSD-3-Clause
 Section: net
 Require-User: network=101:network=101
-SourceDateEpoch: 1786849244
+SourceDateEpoch: 1798312457
 URL: http://hostap.epitest.fi/
 CPE-ID: cpe:/a:w1.fi:hostapd
 Maintainer: Felix Fietkau <nbd@nbd.name>
 Architecture: aarch64_cortex-a53
 Installed-Size: 1761280
-Filename: wpad-openssl_2024.09.15~5ace39b0-r2_aarch64_cortex-a53.ipk
-Size: 842086
-SHA256sum: 48cf901ef2fa74d9a3bee6c4a62e3fe81b708e5a83d5197978c7744b9a385e38
+Filename: wpad-openssl_2024.09.15~5ace39b0-r3_aarch64_cortex-a53.ipk
+Size: 842384
+SHA256sum: 261698d26295072beef394709a5809d06a189d3d474af1f6bf0db9eff4e134ff
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS
  Authenticator and Supplicant
 

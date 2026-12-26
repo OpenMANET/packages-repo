@@ -6,14 +6,14 @@ SourceName: alfred
 License: GPL-2.0-only MIT
 LicenseFiles: LICENSES/preferred/GPL-2.0 LICENSES/preferred/MIT
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://www.open-mesh.org/
 Maintainer: Simon Wunderlich <sw@simonwunderlich.de>
 Architecture: aarch64_cortex-a53
 Installed-Size: 215040
 Filename: alfred_2025.5-r1_aarch64_cortex-a53.ipk
-Size: 34442
-SHA256sum: 9c3d96e3e9de6d6f464bed10b4419efc8b7b28e6486760ee36bf43e2b114bb9d
+Size: 34450
+SHA256sum: f3b4406ad74ffdc0072061d3214311185eccac90cf11e4d2ea85f3b3d13dee26
 Description:  alfred is a user space daemon for distributing arbitrary local information
  over the mesh/network in a decentralized fashion. This data can be anything
  which appears to be useful - originally designed to replace the batman-adv
@@ -36,15 +36,15 @@ SourceName: avahi
 License: LGPL-2.1-or-later
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: http://www.avahi.org/
 CPE-ID: cpe:/a:avahi:avahi
 Maintainer: Ted Hess <thess@kitschensync.net>
 Architecture: aarch64_cortex-a53
 Installed-Size: 10240
 Filename: avahi-daemon-service-http_0.8-r8_aarch64_cortex-a53.ipk
-Size: 1545
-SHA256sum: 6cfc5a5fa5b3a749409f4ff10f605d4f0a5b0856e19991bfaed8f5604489fe5b
+Size: 1551
+SHA256sum: fcf152d253faf9427338ec5482439e734904bb221916c1ff5b5c2e36154ab846
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -65,15 +65,15 @@ SourceName: avahi
 License: LGPL-2.1-or-later
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: http://www.avahi.org/
 CPE-ID: cpe:/a:avahi:avahi
 Maintainer: Ted Hess <thess@kitschensync.net>
 Architecture: aarch64_cortex-a53
 Installed-Size: 10240
 Filename: avahi-daemon-service-ssh_0.8-r8_aarch64_cortex-a53.ipk
-Size: 1524
-SHA256sum: b88cdfbe50c650585b263b49bc7b1f8613811815bc73146b0b8b2b6b6b83c2c7
+Size: 1521
+SHA256sum: 202cf586419e46be336f9e5abc76dc29ae4de575ed3872364caac76df59856a2
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -95,15 +95,15 @@ SourceName: avahi
 License: LGPL-2.1-or-later
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: http://www.avahi.org/
 CPE-ID: cpe:/a:avahi:avahi
 Maintainer: Ted Hess <thess@kitschensync.net>
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
 Filename: avahi-dbus-daemon_0.8-r8_aarch64_cortex-a53.ipk
-Size: 41510
-SHA256sum: 3ba33284e99d8a57af35fe759dce4b779c8b01cdbdb0cdb453f0d98e9a997442
+Size: 41536
+SHA256sum: d53a644702efd7a5e84ef9178b35a0ad809f927fda8a3ccf4c90e45c1683da2b
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -124,15 +124,15 @@ SourceName: avahi
 License: LGPL-2.1-or-later
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: http://www.avahi.org/
 CPE-ID: cpe:/a:avahi:avahi
 Maintainer: Ted Hess <thess@kitschensync.net>
 Architecture: aarch64_cortex-a53
 Installed-Size: 604160
 Filename: avahi-utils_0.8-r8_aarch64_cortex-a53.ipk
-Size: 47968
-SHA256sum: aba9c785c29ad6d3c60257601bde0af33064ebe02fa89d3422fa2ba8923c7638
+Size: 49101
+SHA256sum: e973e2ea7317537a70cc57a696de77c7883f74574e76b50167ae376b4e61b3dd
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -149,7 +149,7 @@ Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  For more information please see the avahi documentation.
 
 Package: batctl-full
-Version: 2025.4-r2
+Version: 2026.4-r1
 Depends: libc, libnl-tiny1, librt
 Provides: batctl
 Alternatives: 300:/usr/sbin/batctl:/usr/libexec/batctl-full
@@ -158,34 +158,34 @@ SourceName: batctl
 License: GPL-2.0-only ISC MIT
 LicenseFiles: LICENSES/preferred/GPL-2.0 LICENSES/preferred/MIT LICENSES/deprecated/ISC
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://www.open-mesh.org/
 Maintainer: Simon Wunderlich <sw@simonwunderlich.de>
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
-Filename: batctl-full_2025.4-r2_aarch64_cortex-a53.ipk
-Size: 53778
-SHA256sum: 8c4f652c1600baee01c71c94984606f200f3cb58dfb23d40eedd6a5cfb5a847a
+Filename: batctl-full_2026.4-r1_aarch64_cortex-a53.ipk
+Size: 47311
+SHA256sum: 8aad9a251d7ab3fd15868e641c9e64858a2b6dd9e8f04dd96883922b2dc66c33
 Description:  batctl is a more intuitive managment utility for B.A.T.M.A.N.-Advanced.
  It is an easier method for configuring batman-adv and provides some
  additional tools for debugging as well. This package builds
- version 2025.4 of the user space utility.
+ version 2026.4 of the user space utility.
  Subcommands for configuration, online and offline debugging are enabled.
 
 Package: bsp-common
-Version: 1.0-r6
+Version: 1.0-r7
 Depends: libc
 Source: feeds/openmanet/boards/bsp-common
 SourceName: bsp-common
 License: GPLv2
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: OpenMANET
 Architecture: aarch64_cortex-a53
-Installed-Size: 20480
-Filename: bsp-common_1.0-r6_aarch64_cortex-a53.ipk
-Size: 4941
-SHA256sum: 4b76828941ea29fd5ccf8af3df5a4914615b4ffe177afad0d371eb8cbb4d5402
+Installed-Size: 30720
+Filename: bsp-common_1.0-r7_aarch64_cortex-a53.ipk
+Size: 5385
+SHA256sum: a660b2fa8b32cb07e2eb14a4d0776acb9af60880a4d4ac7aeb39b3683c15cc33
 Description:  This package provides common board support files for OpenMANET boards.
 
 Package: bsp-venice
@@ -195,32 +195,32 @@ Source: feeds/openmanet/boards/bsp-venice
 SourceName: bsp-venice
 License: GPLv2
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: OpenMANET
 Architecture: aarch64_cortex-a53
 Installed-Size: 20480
 Filename: bsp-venice_1.0-r3_aarch64_cortex-a53.ipk
-Size: 3052
-SHA256sum: b65f335238c7537e8d8ea3f17c7893e6a00a5729dcfc7812451ad463d12291b8
+Size: 3055
+SHA256sum: 899f83ccc2accc0a970d9e2709600c77c0dd926d030f727c676d2d09eab7b2cd
 Description:  This package provides board support for the OpenMANET Venice board.
 
 Package: gpsd-clients
-Version: 3.25-r4
+Version: 3.25-r5
 Depends: libc, libusb-1.0-0, libncurses6
 Source: feeds/openmanet/utils/gpsd
 SourceName: gpsd
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://gpsd.gitlab.io/gpsd/
 CPE-ID: cpe:/a:gpsd_project:gpsd
 Maintainer: Pushpal Sidhu <psidhu.devel@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 2252800
-Filename: gpsd-clients_3.25-r4_aarch64_cortex-a53.ipk
-Size: 1055926
-SHA256sum: 2d96b7a28b185b18a977d2be07deab5204b4adbdff418f14016474b0fb589c2c
+Filename: gpsd-clients_3.25-r5_aarch64_cortex-a53.ipk
+Size: 1055944
+SHA256sum: a2e214c60748965e90aaa728089dd4bee44bd8259482dab90d3d626f41855937
 Description:  gpsd is a userland daemon acting as a translator between GPS and AIS receivers
  and their clients. gpsd listens on port 2947 for clients requesting
  position/time/velocity information.  The receivers are expected to generate
@@ -232,22 +232,22 @@ Description:  gpsd is a userland daemon acting as a translator between GPS and A
  testing the GPS daemon.
 
 Package: gpsd
-Version: 3.25-r4
+Version: 3.25-r5
 Depends: libc, libusb-1.0-0
 Source: feeds/openmanet/utils/gpsd
 SourceName: gpsd
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://gpsd.gitlab.io/gpsd/
 CPE-ID: cpe:/a:gpsd_project:gpsd
 Maintainer: Pushpal Sidhu <psidhu.devel@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 675840
-Filename: gpsd_3.25-r4_aarch64_cortex-a53.ipk
-Size: 296016
-SHA256sum: a8774d4b352d6f1bb069c579146c76c0d0976aceef9cbb9229c4daa5edff61f1
+Filename: gpsd_3.25-r5_aarch64_cortex-a53.ipk
+Size: 296130
+SHA256sum: 1c53420b89c7a76acdf6a4495914a2cac187055259320a164fdb28edbf99c89e
 Description:  gpsd is a userland daemon acting as a translator between GPS and AIS receivers
  and their clients. gpsd listens on port 2947 for clients requesting
  position/time/velocity information.  The receivers are expected to generate
@@ -265,32 +265,32 @@ SourceName: halow-scanner
 License: MIT
 LicenseFiles: LICENSE
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/lmlsna/halow_scanner
 Maintainer: info@openmanet.net
 Architecture: aarch64_cortex-a53
 Installed-Size: 30720
 Filename: halow-scanner_2025.10.27-r1_aarch64_cortex-a53.ipk
-Size: 7093
-SHA256sum: 266c8d7afbccf1ceb770a86afdfcf0afa56934b15823fe29672ce9c03633df1e
+Size: 7091
+SHA256sum: a7c17b68b1107ab142fad27d767008b1c223f9505480df684199b46623ddd87f
 Description:  Measure HaLow channel noise with an RTL-SDR USB receiver.
  Optionally suspend a selected HaLow radio during the scan and restore it.
 
 Package: hostapd_s1g
-Version: mm8108-2.0.0-r5
-Depends: libc, kmod-dot11ah, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
+Version: mm8108-2.0.0-r7
+Depends: libc, kmod-mac80211, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
 Source: feeds/openmanet/morse-micro/hostapd_s1g
 SourceName: hostapd_s1g
 License: BSD-3-Clause
 Section: net
 Require-User: network=101:network=101
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: OpenMANET
 Architecture: aarch64_cortex-a53
 Installed-Size: 1976320
-Filename: hostapd_s1g_mm8108-2.0.0-r5_aarch64_cortex-a53.ipk
-Size: 871563
-SHA256sum: aa820f2f1777b59a0c14409ac90d7d8e389bc20bb049825e335e1f0d3df139ec
+Filename: hostapd_s1g_mm8108-2.0.0-r7_aarch64_cortex-a53.ipk
+Size: 871686
+SHA256sum: 350c758774acc1ad160a98db9fac547b502d96f475d4547d42c1972b95cfcc8f
 Description:  This package contains a full featured Morse Micro patched
  Authenticator.
 
@@ -302,15 +302,15 @@ SourceName: avahi
 License: LGPL-2.1-or-later
 LicenseFiles: LICENSE
 Section: libs
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: http://www.avahi.org/
 CPE-ID: cpe:/a:avahi:avahi
 Maintainer: Ted Hess <thess@kitschensync.net>
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: libavahi-client_0.8-r8_aarch64_cortex-a53.ipk
-Size: 20068
-SHA256sum: 6ddc3e96268204588f8772702429826e0362a576a3b86d451e6c99d1f2b758b2
+Size: 20071
+SHA256sum: bf895242c1c5b964dc42cd5ab6882c3a3e4e298a36b902dfb4074f26c968e435
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -335,15 +335,15 @@ SourceName: avahi
 License: LGPL-2.1-or-later
 LicenseFiles: LICENSE
 Section: libs
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: http://www.avahi.org/
 CPE-ID: cpe:/a:avahi:avahi
 Maintainer: Ted Hess <thess@kitschensync.net>
 Architecture: aarch64_cortex-a53
 Installed-Size: 276480
 Filename: libavahi-dbus-support_0.8-r8_aarch64_cortex-a53.ipk
-Size: 82119
-SHA256sum: 0d0b3e50a7e5c577d936fe647523aa93574f4f979496f8bc38af95a51d2b50ec
+Size: 82106
+SHA256sum: 80e9cc329d40403050d30d62d5d5f8926abfa9aade2103885ead4a85bf7d9ce1
 Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  implementation (library). It facilitates
  service discovery on a local network -- this means that
@@ -370,7 +370,7 @@ Description:  Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
  libavahi-client or avahi-utils.
 
 Package: libgps30
-Version: 3.25-r4
+Version: 3.25-r5
 Depends: libc, libusb-1.0-0
 Provides: libgps
 Source: feeds/openmanet/utils/gpsd
@@ -378,16 +378,16 @@ SourceName: gpsd
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://gpsd.gitlab.io/gpsd/
 ABIVersion: 30
 CPE-ID: cpe:/a:gpsd_project:gpsd
 Maintainer: Pushpal Sidhu <psidhu.devel@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
-Filename: libgps30_3.25-r4_aarch64_cortex-a53.ipk
-Size: 65294
-SHA256sum: fa025791b17363606a0bafa617457b8a5e36b7ed3f21c1f6dc669866c6619698
+Filename: libgps30_3.25-r5_aarch64_cortex-a53.ipk
+Size: 65290
+SHA256sum: 414a7ecd7cb30ed3e2738c58be155f3c9c69fc11f8be2e9840947a4c95c1b55b
 Description:  gpsd is a userland daemon acting as a translator between GPS and AIS receivers
  and their clients. gpsd listens on port 2947 for clients requesting
  position/time/velocity information.  The receivers are expected to generate
@@ -398,218 +398,248 @@ Description:  gpsd is a userland daemon acting as a translator between GPS and A
  This package contains the libgps library.
 
 Package: libwpa_client_s1g
-Version: mm8108-2.0.0-r2
+Version: mm8108-2.0.0-r4
 Depends: libc, wpa_supplicant_s1g
 Source: feeds/openmanet/morse-micro/wpa_supplicant_s1g
 SourceName: wpa_supplicant_s1g
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: OpenMANET
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
-Filename: libwpa_client_s1g_mm8108-2.0.0-r2_aarch64_cortex-a53.ipk
-Size: 18843
-SHA256sum: 2af33a1bd4a420ced5f14c9cda386e801c09698f20b1020c82725f9cdc0f638b
+Filename: libwpa_client_s1g_mm8108-2.0.0-r4_aarch64_cortex-a53.ipk
+Size: 18845
+SHA256sum: ba18ece7286775303d1517368b47b196523cf0b5304406f8d22c3ee670463be4
 Description:  wpa_supplicant_s1g client library
 
 Package: luci-app-ekhwizards
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base, luci-app-morseconfig
 Source: feeds/openmanet/luci/luci-app-ekhwizards
 SourceName: luci-app-ekhwizards
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 153600
-Filename: luci-app-ekhwizards_git-26.317.82360-22fef8b_all.ipk
-Size: 22505
-SHA256sum: 8f2614d30a49d1cd1da0f254013a7c4b3d634d89d3e60485cb6bffd4a6f08332
+Filename: luci-app-ekhwizards_git-26.360.69142-653def2_all.ipk
+Size: 22500
+SHA256sum: 0c853dcd8245b695d4b5fbda77cb73ea8e24439c9d9576f69c64767bc5519517
 Description:  LuCI Wizards for HaLow evaluation kits
 
 Package: luci-app-morseconfig
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base, libiwinfo20250326, libiwinfo-lua, luci-lib-morseui, netifd-morse, morse-regdb, qrencode
 Source: feeds/openmanet/luci/luci-app-morseconfig
 SourceName: luci-app-morseconfig
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 522240
-Filename: luci-app-morseconfig_git-26.317.82360-22fef8b_all.ipk
-Size: 118532
-SHA256sum: 0740e81d837479ff69f96fa1c0442e1a33e866d929562d803fa4b2ffadbe34a6
+Filename: luci-app-morseconfig_git-26.360.69142-653def2_all.ipk
+Size: 118543
+SHA256sum: 8b08814a1bafdfc0ac04fcb1cdc3fa69c046fd5cd8827eec729a41a4f8854e20
 Description:  LuCI Morse Configuration
 
 Package: luci-lib-morseui
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base
 Source: feeds/openmanet/luci/luci-lib-morseui
 SourceName: luci-lib-morseui
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 30720
-Filename: luci-lib-morseui_git-26.317.82360-22fef8b_all.ipk
-Size: 6828
-SHA256sum: 1756cfb5eacb4aaa407e202fc0abba03000c3b9bd655421001bc27601c5c0c55
+Filename: luci-lib-morseui_git-26.360.69142-653def2_all.ipk
+Size: 6835
+SHA256sum: 9e0ea6a43bb1b36a8f10a3bf799343c84d32f48942191211d8335baba3b422a4
 Description:  LuCI Morse UI Library
 
 Package: luci-lib-vivagraphjs
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc
 Source: feeds/openmanet/luci/luci-lib-vivagraphjs
 SourceName: luci-lib-vivagraphjs
 Section: luci
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/anvaka/VivaGraphJS/
 Maintainer: Morse Micro
 Architecture: all
 Installed-Size: 71680
-Filename: luci-lib-vivagraphjs_git-26.317.82360-22fef8b_all.ipk
+Filename: luci-lib-vivagraphjs_git-26.360.69142-653def2_all.ipk
 Size: 22407
-SHA256sum: 3dbfa897ccca1365044fbaf40e4415b0d09db4ce6462f8b339771560119404d9
+SHA256sum: 7a5bed09c2de9cd249f5f3922be2b288ea48fb251be9ce5e94bbd9d488949599
 Description:  minified VivaGraphJS javascript library
 
 Package: luci-mod-home
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, luci-base, libiwinfo20250326, luci-app-morseconfig, luci-lib-vivagraphjs, morse-mode
 Source: feeds/openmanet/luci/luci-mod-home
 SourceName: luci-mod-home
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 71680
-Filename: luci-mod-home_git-26.317.82360-22fef8b_all.ipk
-Size: 17026
-SHA256sum: e10a5c5d2ee1393e5aa1597a27a4a0547a8e51ac1a27b275bc8f0934fabbdf7f
+Filename: luci-mod-home_git-26.360.69142-653def2_all.ipk
+Size: 17029
+SHA256sum: 464af9ea79d5d5bdeccad5bf97ef44e23af4e79f91ab8cebcc8af628b8c7ef8b
 Description:  LuCI Home
 
 Package: luci-theme-openmanetargon
-Version: git-26.317.82360-22fef8b
+Version: git-26.360.69142-653def2
 Depends: libc, morse-mode, luci-lua-runtime
 Source: feeds/openmanet/luci/luci-theme-openmanetargon
 SourceName: luci-theme-openmanetargon
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 1157120
-Filename: luci-theme-openmanetargon_git-26.317.82360-22fef8b_all.ipk
-Size: 991336
-SHA256sum: 78a164f128d4a92f9b29b36a1237cf263768600ed12ebc2c13bf448dc43e037f
+Filename: luci-theme-openmanetargon_git-26.360.69142-653def2_all.ipk
+Size: 991343
+SHA256sum: 419a1426c6ce5d432c7dc5a4fe865f1a614ea1ef4cdf1d96e8b2529e04cfab28
 Description:  LuCI OpenMANET Argon Theme
 
 Package: mm8108-firmware
-Version: 2.0.0-r1
+Version: 2.2.3-r1
 Depends: libc
 Source: feeds/openmanet/morse-micro/mm8108-firmware
 SourceName: mm8108-firmware
 Section: firmware
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://github.com/MorseMicro/morse-firmware.git
 Maintainer: OpenMANET
 Architecture: aarch64_cortex-a53
-Installed-Size: 501760
-Filename: mm8108-firmware_2.0.0-r1_aarch64_cortex-a53.ipk
-Size: 250975
-SHA256sum: 2f5f5ac5c347d40b3cd03c571486c5fe51faed55b01f5d00353c2564d35a8352
+Installed-Size: 522240
+Filename: mm8108-firmware_2.2.3-r1_aarch64_cortex-a53.ipk
+Size: 260329
+SHA256sum: 844efee7608185e0c9ee94bed91abb3762fce5d78c6ea1467a1b66db56c2b9f4
 Description:  Morse Micro mm8108 WIFI HaLow firmware
 
 Package: morse-copy-coredump
-Version: 2
-Depends: libc, kmod-dot11ah
+Version: 3
+Depends: libc, kmod-mac80211
 Source: feeds/openmanet/morse-micro/morse-copy-coredump
 SourceName: morse-copy-coredump
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: Morse Micro
 Architecture: aarch64_cortex-a53
 Installed-Size: 10240
-Filename: morse-copy-coredump_2_aarch64_cortex-a53.ipk
-Size: 1531
-SHA256sum: 0d13671a1f99bd9fa72319ec0f4210156b92f0e8f9846f045ee34b645e222eb1
+Filename: morse-copy-coredump_3_aarch64_cortex-a53.ipk
+Size: 1527
+SHA256sum: 02c83ca07771a6533c5b16a3eca6ae38fd19d3bb4998612bbd75d9593cab8454
 Description:  Copy morse driver coredumps from sysfs to /var/log
  when they appear (detected via hotplug).
 
 Package: morsecli
-Version: mm8108-2.0.0-r7
-Depends: libc, kmod-dot11ah, libnl200, libusb-1.0-0
+Version: mm8108-2.0.0-r8
+Depends: libc, kmod-mac80211, libnl200, libusb-1.0-0
 Source: feeds/openmanet/morse-micro/morsecli
 SourceName: morsecli
 License: GPLv2
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: Morse Micro <info@morsemicro.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 215040
-Filename: morsecli_mm8108-2.0.0-r7_aarch64_cortex-a53.ipk
-Size: 75949
-SHA256sum: 240337edb54f8a586eef732d291d0db0d845c64e703ffcf4a9271d49981c5b62
+Filename: morsecli_mm8108-2.0.0-r8_aarch64_cortex-a53.ipk
+Size: 75954
+SHA256sum: 903d0559cb7419c1b34f3cf7da99311c601755e50f82a5cc472acddc76be434f
 Description:  Morse Micro WIFI HaLow driver command line tool
 
 Package: netifd-morse
-Version: 2
-Depends: libc, kmod-dot11ah, morse-regdb, wpa_supplicant_s1g, hostapd_s1g, morsecli
+Version: 6
+Depends: libc, kmod-mac80211, morse-regdb, wpa_supplicant_s1g, hostapd_s1g, morsecli
 Source: feeds/openmanet/morse-micro/netifd-morse
 SourceName: netifd-morse
 License: GPLv2
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: Morse Micro <info@morsemicro.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
-Filename: netifd-morse_2_aarch64_cortex-a53.ipk
-Size: 33286
-SHA256sum: 507833eb95b94a0fb62dc7755d56d51174a6637bf115b6124fc142f9cbfc3659
+Filename: netifd-morse_6_aarch64_cortex-a53.ipk
+Size: 33342
+SHA256sum: 25a7954c3529ffe3051dcd658cbefbbc0c90ae093ec669bf8887d19ae4e5f1e1
 Description:  Morse Micro HaLow support for netifd
 
 Package: openmanet-morse-stack
-Version: 1.0-r1
-Depends: libc, netifd-morse, morse-mode, morse-boot-prints, morse-regdb, morsecli, hostapd_s1g, wpa_supplicant_s1g, libwpa_client_s1g, smart_manager, morse-copy-coredump, morse-bundle, morse-button, morse-leds, morse_mesh11sd, morse-board-config, morse-board-config-hotplug-model, luci-lib-morseui, luci-lib-vivagraphjs, luci-app-morseconfig, luci-app-ekhwizards, luci-mod-home, luci-theme-openmanetargon
+Version: 1.0-r2
+Depends: libc, netifd-morse, morse-mode, morse-boot-prints, morse-regdb, morsecli, hostapd_s1g, wpa_supplicant_s1g, libwpa_client_s1g, smart_manager, morse-copy-coredump, morse-bundle, morse-button, morse-leds, openmanet_mesh11sd, morse-board-config, morse-board-config-hotplug-model, luci-lib-morseui, luci-lib-vivagraphjs, luci-app-morseconfig, luci-app-ekhwizards, luci-mod-home, luci-theme-openmanetargon
 Source: feeds/openmanet/morse-micro/openmanet-morse-stack
 SourceName: openmanet-morse-stack
 License: Apache-2.0
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Architecture: aarch64_cortex-a53
 Installed-Size: 10240
-Filename: openmanet-morse-stack_1.0-r1_aarch64_cortex-a53.ipk
-Size: 1104
-SHA256sum: 49d8fc2022cfeb0980bac93988b3188ba7740d1679eb565d553f789b8d8b5ca0
+Filename: openmanet-morse-stack_1.0-r2_aarch64_cortex-a53.ipk
+Size: 1106
+SHA256sum: 812acbf63f30541bcdb59fa0bce6bb3f49f1b1cbd40d09dc2ae8b3576b2bd974
 Description:  Meta-package selecting the complete radio-agnostic Morse Micro HaLow
  userspace and LuCI stack used on all OpenMANET boards. Enabled once in
  boards/common/openmanet_diffconfig via
  CONFIG_PACKAGE_openmanet-morse-stack=y.
 
+Package: openmanet_mesh11sd
+Version: 1.2.0-r1
+Depends: libc, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-nl80211
+Conflicts: morse_mesh11sd
+Provides: mesh11sd
+Source: feeds/openmanet/routing/openmanet_mesh11sd
+SourceName: openmanet_mesh11sd
+License: GPL-2.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1798312342
+URL: https://github.com/opennds/mesh11sd
+Maintainer: Rob White <rob@blue-wave.net>
+Architecture: all
+Installed-Size: 30720
+Filename: openmanet_mesh11sd_1.2.0-r1_all.ipk
+Size: 7790
+SHA256sum: 1c8aa6f155f991a3dcfb4129e55c28a4d4bb8bc923a63b7f8c960e2af9e33777
+Description:  Mesh11sd is a dynamic parameter configuration daemon for 802.11s mesh networks.
+ It was originally designed to leverage 802.11s mesh networking at Captive Portal venues.
+ This is the open source version and it enables easy and automated mesh network operation with multiple mesh nodes.
+ It allows all mesh parameters supported by the wireless driver to be set in the uci config file.
+ Settings take effect immediately without having to restart the wireless network.
+ Default settings give rapid and reliable layer 2 mesh convergence.
+ Without mesh11sd, many mesh parameters cannot be set in the uci wireless config file as the mesh interface must be up before the parameters can be set.
+ Some of those that are supported, would fail to be implemented when the network is (re)started resulting in errors or dropped nodes.
+ The mesh11sd daemon dynamically checks configured parameters and sets them as required.
+ This version does not require a Captive Portal to be running.
+ The modified openmanet_mesh11sd would allow reconfiguring the wpa supplicant everytime there is 11sMesh config modification.
+
 Package: openmanetd
-Version: 1.4.0-r1
+Version: main-r22
 Depends: libc, kmod-batman-adv, alfred, libnl-tiny1, librt, libopus, libevdev, alsa-lib, kmod-usb-core, kmod-usb-audio, kmod-sound-core, libopusfile, hidapi, libpam
 Source: feeds/openmanet/openmanetd
 SourceName: openmanetd
 License: MIT
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: Corey Wagehoft
 Architecture: aarch64_cortex-a53
-Installed-Size: 38922240
-Filename: openmanetd_1.4.0-r1_aarch64_cortex-a53.ipk
-Size: 12839841
-SHA256sum: 051e974826e8472fdb9e0bc66a92427144e1a5eb910cb8443c10148e8e86f68b
+Installed-Size: 40437760
+Filename: openmanetd_main-r22_aarch64_cortex-a53.ipk
+Size: 13229432
+SHA256sum: f136a76e64c3e84c4f6a3bd742bdd7e64e2bf4b58ec203045355c6fdb63d9ac3
 Description:  A management application for openmanetd written in Go.
  Includes:
  - comms: A multicast push-to-talk voice application written in Go using PortAudio, Opus, and evdev.
@@ -621,13 +651,13 @@ Source: feeds/openmanet/utils/openvlm
 SourceName: openvlm
 License: MIT
 Section: utils
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: Corey Wagehoft
 Architecture: aarch64_cortex-a53
 Installed-Size: 3092480
 Filename: openvlm_1.0.4-r3_aarch64_cortex-a53.ipk
-Size: 1249482
-SHA256sum: 3a7a1dd5778a7c1a99343d7f645d0418d93cbca68ae75ff2490904715b013f66
+Size: 1249382
+SHA256sum: 9b15f8c38eccb7d5042e3afeb509db319bb90246f7384d97a740853a1f38e15c
 Description:  Cross-platform CLI for reading, writing, and validating the EEPROM on OpenVLM USB audio devices.
 
 Package: python3-pyrtlsdr
@@ -637,31 +667,31 @@ Source: feeds/openmanet/lang/python/python-pyrtlsdr
 SourceName: python-pyrtlsdr
 License: GPL-3.0-or-later
 Section: lang
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://pypi.org/project/pyrtlsdr/
 Maintainer: info@openmanet.net
 Architecture: aarch64_cortex-a53
 Installed-Size: 122880
 Filename: python3-pyrtlsdr_0.3.0-r1_aarch64_cortex-a53.ipk
-Size: 40217
-SHA256sum: fbebbb06117e806c790cd9dd65eda4652a56023e46ef138f0cf73315d4740b1f
+Size: 40216
+SHA256sum: 08b6ca266d26a3b03e8f00f0870f55226c0d1c739c192566de6d2330043a2d3b
 Description:  Python bindings for RTL-SDR
 
 Package: smart_manager
-Version: mm8108-2.0.0-r3
-Depends: libc, kmod-dot11ah, libnl200, libpthread, libconfig11, hostapd_s1g
+Version: mm8108-2.0.0-r4
+Depends: libc, kmod-mac80211, libnl200, libpthread, libconfig11, hostapd_s1g
 Source: feeds/openmanet/morse-micro/smart-manager
 SourceName: smart_manager
 License: BSD-3-Clause
 Section: net
 Require-User: network=101:network=101
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: Morse Micro
 Architecture: aarch64_cortex-a53
 Installed-Size: 225280
-Filename: smart_manager_mm8108-2.0.0-r3_aarch64_cortex-a53.ipk
-Size: 63900
-SHA256sum: aaf1485c865926ad3ee5e1cdffe14c709999326935e1ddb2d77eddc18ecf77f5
+Filename: smart_manager_mm8108-2.0.0-r4_aarch64_cortex-a53.ipk
+Size: 63929
+SHA256sum: f0e38ff5a65e3c5994acb601304eb96f25f5c603f6005a2d609ac78d59e352a0
 Description:  Morse Micro HaLow DCS Smart Manager
 
 Package: tailscale
@@ -673,32 +703,32 @@ SourceName: tailscale
 License: BSD-3-Clause
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 URL: https://tailscale.com
 CPE-ID: cpe:/a:tailscale:tailscale
 Maintainer: Zephyr Lykos <self@mochaa.ws>, Sandro Jäckel <sandro.jaeckel@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 25835520
 Filename: tailscale_1.94.1-r1_aarch64_cortex-a53.ipk
-Size: 9733426
-SHA256sum: f3d568f4e2cdc9186453bca454a1ee2453c8317417a9089116461bc3b12ec341
+Size: 9733594
+SHA256sum: 94e4548b9980346958b136e028f4d9a889f7b2cff8f58ad814eb3d4b19bcc359
 Description:  It creates a secure network between your servers, computers,
  and cloud instances. Even when separated by firewalls or subnets.
 
 Package: wpa_supplicant_s1g
-Version: mm8108-2.0.0-r2
-Depends: libc, kmod-dot11ah, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
+Version: mm8108-2.0.0-r4
+Depends: libc, kmod-mac80211, kmod-cfg80211, morsecli, libnl200, libopenssl3, libubus20250102, libblobmsg-json20240329
 Source: feeds/openmanet/morse-micro/wpa_supplicant_s1g
 SourceName: wpa_supplicant_s1g
 License: BSD-3-Clause
 Section: net
 Require-User: network=101:network=101
-SourceDateEpoch: 1794610360
+SourceDateEpoch: 1798312342
 Maintainer: OpenMANET
 Architecture: aarch64_cortex-a53
 Installed-Size: 2836480
-Filename: wpa_supplicant_s1g_mm8108-2.0.0-r2_aarch64_cortex-a53.ipk
-Size: 1271983
-SHA256sum: f5df1aeb02597be5bc0d851a4b6eeb70267b25feca1070be882b7209670b789e
+Filename: wpa_supplicant_s1g_mm8108-2.0.0-r4_aarch64_cortex-a53.ipk
+Size: 1272391
+SHA256sum: 0ed6b419266aa1d52011308f11a1f15c8afba2952a964fb64786b19910b22f39
 Description:  Morse Micro HaLow wpa_supplicant
 

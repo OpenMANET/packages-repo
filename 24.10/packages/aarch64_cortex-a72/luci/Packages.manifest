@@ -146,8 +146,8 @@ Maintainer: OpenWrt LuCI community
 Architecture: aarch64_cortex-a72
 Installed-Size: 573440
 Filename: luci-base_git-25.233.06936-53e6515_aarch64_cortex-a72.ipk
-Size: 132029
-SHA256sum: 3627591f1af45d82465580abde7b321c8c582a699f86ff0c9281d4880220db73
+Size: 132027
+SHA256sum: e82059e3af7053c41b9e8a91c7857823e0b162905a551a2feef47cc37ba876f1
 Description:  LuCI core runtime
 
 Package: luci-compat

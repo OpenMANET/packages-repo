@@ -273,8 +273,8 @@ CPE-ID: cpe:/a:linuxfoundation:containerd
 Architecture: aarch64_cortex-a53
 Installed-Size: 107612160
 Filename: containerd_1.7.22-r1_aarch64_cortex-a53.ipk
-Size: 35179142
-SHA256sum: 9ec3a2a8fb4dcf1ef596b79346f7659d8fdad106accd0868dc7c29154ed67b47
+Size: 35180343
+SHA256sum: 471c5cf49bc1c70eb2577ba0ea134d49dd84b229ae476b5effb1f78ac968f15d
 Description:  An industry-standard container runtime with an emphasis on simplicity, robustness and portability
 
 Package: coreutils-stty
@@ -360,8 +360,8 @@ URL: https://www.docker.com/
 Architecture: aarch64_cortex-a53
 Installed-Size: 62330880
 Filename: dockerd_27.3.1-r3_aarch64_cortex-a53.ipk
-Size: 20426798
-SHA256sum: cebbb073b327e83a109998a0c39803aeda0caaad4a4536ad93fb45dd6f62cbd0
+Size: 20427119
+SHA256sum: 987d257181db83115e3bff4e7d6abc365c8a0f8513a24aabbb035c697e3dc816
 Description:  The Docker CE Engine.
 
 Package: evtest
@@ -1947,8 +1947,8 @@ CPE-ID: cpe:/a:linuxfoundation:runc
 Architecture: aarch64_cortex-a53
 Installed-Size: 9830400
 Filename: runc_1.1.14-r1_aarch64_cortex-a53.ipk
-Size: 3446295
-SHA256sum: ccf6485431fc27589c7ed7e3d566e934cb91ad430f1e6062ac79c5a326695bc9
+Size: 3446245
+SHA256sum: f4bd7d832c3e6042ad419ebd85d66fe5fc99fd52f08fda86892fe023af8cbbb7
 Description:  runc is a CLI tool for spawning and running containers according to the OCI specification.
 
 Package: tini

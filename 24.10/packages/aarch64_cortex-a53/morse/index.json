@@ -9,7 +9,6 @@
     "morse-button": "1",
     "morse-leds": "1",
     "morse-mode": "1",
-    "morse-regdb": "v2.7.0-r1",
-    "morse_mesh11sd": "1.2.0-r1"
+    "morse-regdb": "v2.7.0-r1"
   }
 }

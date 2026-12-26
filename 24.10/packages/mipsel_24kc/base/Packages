@@ -491,16 +491,16 @@ SHA256sum: af1a6005b210c9bfc76a089a60c330b09f3be8e0b3529159045e548c399de2d0
 Description:  OpenWrt getrandom system helper
 
 Package: hostapd-common
-Version: 2024.09.15~5ace39b0-r2
+Version: 2024.09.15~5ace39b0-r3
 Depends: libc
 License: BSD-3-Clause
 Section: net
 CPE-ID: cpe:/a:w1.fi:hostapd
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: hostapd-common_2024.09.15~5ace39b0-r2_mipsel_24kc.ipk
-Size: 2706
-SHA256sum: 1d9fcf4ecca65ef790203a73a77490eaeb0dd11c446d1e488f3af51a41e45a2c
+Filename: hostapd-common_2024.09.15~5ace39b0-r3_mipsel_24kc.ipk
+Size: 2707
+SHA256sum: f5b34d6c4fa834875e107f56541c04a31e4a558bd3fc70c627ca52efb3620df2
 Description:  hostapd/wpa_supplicant common support files
 
 Package: ibt-firmware
@@ -1938,18 +1938,6 @@ Size: 4717
 SHA256sum: 6023129dd1511e1c5444a8e2889e2890418b72b0e3ced16941324fcf30342c54
 Description:  Ralink RT28xx/3xxx PCI/SoC firmware
 
-Package: rt2800-usb-firmware
-Version: 20241110-r2
-Depends: libc
-Section: firmware
-URL: http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
-Architecture: mipsel_24kc
-Installed-Size: 20480
-Filename: rt2800-usb-firmware_20241110-r2_mipsel_24kc.ipk
-Size: 3673
-SHA256sum: 45e786188327ea77136de7008c36c787a72347bc389fcad475148b6078132020
-Description:  Ralink RT28xx/3xxx USB firmware
-
 Package: rt61-pci-firmware
 Version: 20241110-r2
 Depends: libc
@@ -2540,8 +2528,8 @@ SHA256sum: c221b193352b4458fa95e0757b6a4787a32ceeae04097c1454eb9270895e45ca
 Description:  TI WL18xx firmware
 
 Package: wpad-openssl
-Version: 2024.09.15~5ace39b0-r2
-Depends: hostapd-common (=2024.09.15~5ace39b0-r2), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libopenssl3, libopenssl-legacy
+Version: 2024.09.15~5ace39b0-r3
+Depends: hostapd-common (=2024.09.15~5ace39b0-r3), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libopenssl3, libopenssl-legacy
 Conflicts: hostapd, hostapd-basic, hostapd-basic-openssl, hostapd-basic-wolfssl, hostapd-basic-mbedtls, hostapd-mini, hostapd-openssl, hostapd-wolfssl, hostapd-mbedtls, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad-basic-mbedtls, wpad-mini, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad-basic-mbedtls, wpad-mini
 Provides: hostapd, wpa-supplicant
 License: BSD-3-Clause
@@ -2550,9 +2538,9 @@ URL: http://hostap.epitest.fi/
 CPE-ID: cpe:/a:w1.fi:hostapd
 Architecture: mipsel_24kc
 Installed-Size: 1443840
-Filename: wpad-openssl_2024.09.15~5ace39b0-r2_mipsel_24kc.ipk
-Size: 764651
-SHA256sum: cd70e9d874738040e3723e548b81b9836a376ffbb7990773aaa4c870e82e8e1d
+Filename: wpad-openssl_2024.09.15~5ace39b0-r3_mipsel_24kc.ipk
+Size: 764895
+SHA256sum: b4976eaf333fca4e622f295401841d93e6b1cb4e39569200f24b2ce22957beaa
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS
  Authenticator and Supplicant
 

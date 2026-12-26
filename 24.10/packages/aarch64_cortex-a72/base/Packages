@@ -593,16 +593,16 @@ SHA256sum: 590ac6bc9dda7f9154e9b7099dfa2ddd2789b92e89d53e8828df58de3af88af5
 Description:  OpenWrt getrandom system helper
 
 Package: hostapd-common
-Version: 2024.09.15~5ace39b0-r2
+Version: 2024.09.15~5ace39b0-r3
 Depends: libc
 License: BSD-3-Clause
 Section: net
 CPE-ID: cpe:/a:w1.fi:hostapd
 Architecture: aarch64_cortex-a72
 Installed-Size: 20480
-Filename: hostapd-common_2024.09.15~5ace39b0-r2_aarch64_cortex-a72.ipk
-Size: 2714
-SHA256sum: 10461be2cb6d3e12d75527be4522a65a70e99b45b3537bb04a4050a7610f4006
+Filename: hostapd-common_2024.09.15~5ace39b0-r3_aarch64_cortex-a72.ipk
+Size: 2705
+SHA256sum: a1573540236430b07fd9b650499895955e7f6d66288edf692fd18494cacbd9aa
 Description:  hostapd/wpa_supplicant common support files
 
 Package: ibt-firmware
@@ -3004,8 +3004,8 @@ SHA256sum: 838df812f891c07747267d8489c8d0ed802798863b06e3f611e110eed64e90a8
 Description:  TI WL18xx firmware
 
 Package: wpad-basic-mbedtls
-Version: 2024.09.15~5ace39b0-r2
-Depends: hostapd-common (=2024.09.15~5ace39b0-r2), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libmbedtls21
+Version: 2024.09.15~5ace39b0-r3
+Depends: hostapd-common (=2024.09.15~5ace39b0-r3), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libmbedtls21
 Conflicts: hostapd, hostapd-basic, hostapd-basic-openssl, hostapd-basic-wolfssl, hostapd-basic-mbedtls, hostapd-mini, hostapd-openssl, hostapd-wolfssl, hostapd-mbedtls, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl
 Provides: hostapd, wpa-supplicant
 License: BSD-3-Clause
@@ -3014,14 +3014,14 @@ URL: http://hostap.epitest.fi/
 CPE-ID: cpe:/a:w1.fi:hostapd
 Architecture: aarch64_cortex-a72
 Installed-Size: 1167360
-Filename: wpad-basic-mbedtls_2024.09.15~5ace39b0-r2_aarch64_cortex-a72.ipk
-Size: 552839
-SHA256sum: 480fa399d08f535dc8109c05185b58a97459e530b4ba50fd0704b4c2a42c15ac
+Filename: wpad-basic-mbedtls_2024.09.15~5ace39b0-r3_aarch64_cortex-a72.ipk
+Size: 552920
+SHA256sum: f1fa357b18e927683adaf83b9a769a48132fa3ac082e463038b866e50b16fc06
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator and Supplicant with WPA-PSK, SAE (WPA3-Personal), 802.11r and 802.11w support.
 
 Package: wpad-openssl
-Version: 2024.09.15~5ace39b0-r2
-Depends: hostapd-common (=2024.09.15~5ace39b0-r2), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libopenssl3, libopenssl-legacy
+Version: 2024.09.15~5ace39b0-r3
+Depends: hostapd-common (=2024.09.15~5ace39b0-r3), libc, libnl-tiny1, hostapd-common, ucode, libucode20230711, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, libubus20250102, libblobmsg-json20240329, libudebug, libopenssl3, libopenssl-legacy
 Conflicts: hostapd, hostapd-basic, hostapd-basic-openssl, hostapd-basic-wolfssl, hostapd-basic-mbedtls, hostapd-mini, hostapd-openssl, hostapd-wolfssl, hostapd-mbedtls, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad-basic-mbedtls, wpad-mini, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-mesh-mbedtls, wpad-basic, wpad-basic-openssl, wpad-basic-wolfssl, wpad-basic-mbedtls, wpad-mini
 Provides: hostapd, wpa-supplicant
 License: BSD-3-Clause
@@ -3030,9 +3030,9 @@ URL: http://hostap.epitest.fi/
 CPE-ID: cpe:/a:w1.fi:hostapd
 Architecture: aarch64_cortex-a72
 Installed-Size: 1761280
-Filename: wpad-openssl_2024.09.15~5ace39b0-r2_aarch64_cortex-a72.ipk
-Size: 844755
-SHA256sum: 862bc53166cf84f322dde8ca52ad46135660c285165437d47ea14a9a00023dbb
+Filename: wpad-openssl_2024.09.15~5ace39b0-r3_aarch64_cortex-a72.ipk
+Size: 845074
+SHA256sum: 08b1a29a28af3c485ac147d14744ba2face45e6bc47694d454499db926eab960
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS
  Authenticator and Supplicant
 

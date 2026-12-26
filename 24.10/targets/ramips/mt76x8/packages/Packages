@@ -7,8 +7,8 @@ URL: http://openwrt.org/
 Architecture: mipsel_24kc
 Installed-Size: 276480
 Filename: base-files_6~d9340319c6_mipsel_24kc.ipk
-Size: 53421
-SHA256sum: d88a186046b4a26c8ab174b898ce7eaea908d4486186a1161f7b81fac56df032
+Size: 53417
+SHA256sum: 075e74da14c1a20df4afbe8b273d099cc987cf032eaa597722d29453cca2565e
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -308,29 +308,29 @@ SHA256sum: a54ca12e11c1f2e5cf121bf7b012119912f1adea4dd3b5244557d5ba51645993
 Description:  ath10k-ct driver optimized for CT ath10k firmware
 
 Package: kmod-ath10k-smallbuffers
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-ath
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/ath10k
 Architecture: mipsel_24kc
 Installed-Size: 471040
-Filename: kmod-ath10k-smallbuffers_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 181925
-SHA256sum: e413cb987384d4d83d220a224e05f4e52beb68bbf97ba5583746dbd011db1d78
+Filename: kmod-ath10k-smallbuffers_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 181919
+SHA256sum: 072cf34b9f1ee6648035cc8cb7a8f6d8bbe8c85d015a2f5b351f6f0be0577c42
 Description:  Atheros 802.11ac wireless cards support (small buffers for low-RAM devices)
 
 Package: kmod-ath12k
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-ath, kmod-crypto-michael-mic, kmod-qrtr-mhi, kmod-qcom-qmi-helpers
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/ath12k
 Architecture: mipsel_24kc
 Installed-Size: 419840
-Filename: kmod-ath12k_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 167209
-SHA256sum: 3ef41bdc067e4ce1bd53705a458c2450352530bcbc8a250758b904efa9f69299
+Filename: kmod-ath12k_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 167142
+SHA256sum: 9848500c1c5a834781aa9be335201b17235829e9ec0f83d2509c39d91fc62114
 Description:  This module adds support for Qualcomm Technologies 802.11be family of
  chipsets with PCI bus.
 
@@ -348,71 +348,71 @@ SHA256sum: c2c39eb1ebe79285fe2d506c67421f768936dc820b8f926c237ce43804d129bc
 Description:  Kernel support for ATH3K Module
 
 Package: kmod-ath5k
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-ath
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/ath5k
 Architecture: mipsel_24kc
 Installed-Size: 194560
-Filename: kmod-ath5k_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 77736
-SHA256sum: 90361cde1f322ca16495e4f503e5ab6c431a6aab5703cd7412636065fea84c4f
+Filename: kmod-ath5k_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 77753
+SHA256sum: 14c54450ffdfe3511625d168bd67caf08b3742188c1ab792351f64d1ef78d36b
 Description:  This module adds support for wireless adapters based on
  Atheros 5xxx chipset.
 
 Package: kmod-ath6kl-sdio
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mmc, kmod-ath6kl
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/ath6kl
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-ath6kl-sdio_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 8984
-SHA256sum: 684449c7cf4c7b70e53f2fc6daa4fb1babfc30be5b15ec9f54003efebecea6f0
+Filename: kmod-ath6kl-sdio_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 8988
+SHA256sum: 0f5b809a66d2dbb049f6e120505d26b188586f4a226299caf0ad3af48d36eae4
 Description:  This module adds support for wireless adapters based on
  Atheros IEEE 802.11n AR6003 and AR6004 family of chipsets.
 
 Package: kmod-ath6kl-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-usb-core, kmod-ath6kl
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/ath6kl
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-ath6kl-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7005
-SHA256sum: a6fcd0578b0e851da681a766af2cade0be53ab495d726522870a59945d6c56b0
+Filename: kmod-ath6kl-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7004
+SHA256sum: ab5adc57d281d3b676899fa70215919bdabe0f5b4867a2832780b31dca9b370a
 Description:  This module adds support for wireless adapters based on the
  Atheros IEEE 802.11n AR6004 chipset.
 
 Package: kmod-ath6kl
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-ath
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/ath6kl
 Architecture: mipsel_24kc
 Installed-Size: 256000
-Filename: kmod-ath6kl_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 103823
-SHA256sum: d90ba2b9e158a952adac4fb5db3f6b44d4b0811770479c07137ebc706bcbf8fc
+Filename: kmod-ath6kl_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 103796
+SHA256sum: 8e7bdd151a45fe00692bc0a529d7bcba6b8cb135992d88b43cd8a5cae31bf57b
 Description:  Atheros FullMAC wireless devices (common code for ath6kl_sdio and ath6kl_usb)
 
 Package: kmod-ath
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-ath_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 12365
-SHA256sum: 73577909c8c8f1ba670e3ff6688f3dbae969a762b6c18ce8d3e483ff318bb724
+Filename: kmod-ath_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 12367
+SHA256sum: 8cff4569a0c8ed1c09cb6b7f3465629c7ca988cd692652f61c0c6f2bd614546a
 Description:  This module contains some common parts needed by Atheros Wireless drivers.
 
 Package: kmod-atm
@@ -429,21 +429,21 @@ SHA256sum: 74ed7125f28c32df05e036a3508e42cfe39e5d4d0d41fd175cc5fdee4f47dcd7
 Description:  Kernel modules for ATM support
 
 Package: kmod-batman-adv
-Version: 6.6.138.2025.4-r2
+Version: 6.6.138.2026.4-r1
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-lib-crc16, kmod-lib-crc32c, kmod-cfg80211, batctl
 License: GPL-2.0-only MIT
 Section: kernel
 URL: https://www.open-mesh.org/
 Architecture: mipsel_24kc
-Installed-Size: 204800
-Filename: kmod-batman-adv_6.6.138.2025.4-r2_mipsel_24kc.ipk
-Size: 80038
-SHA256sum: bd63dd503ebaca03e9397de5b2b29528be63d37c80f57d37826a8d23fc75a73c
+Installed-Size: 215040
+Filename: kmod-batman-adv_6.6.138.2026.4-r1_mipsel_24kc.ipk
+Size: 84467
+SHA256sum: 78d5011cc355dcf36257e9dca51fa6a2d4cf01e68959421d57c54d6fa96807b3
 Description:  B.A.T.M.A.N. (better approach to mobile ad-hoc networking) is
  a routing protocol for multi-hop ad-hoc mesh networks. The
  networks may be wired or wireless. See
  https://www.open-mesh.org/ for more information and user space
- tools. This package builds version 2025.4 of the kernel
+ tools. This package builds version 2026.4 of the kernel
  module.
 
 Package: kmod-bluetooth
@@ -486,16 +486,16 @@ SHA256sum: c3728fcc4941e43204bb669b562c7edc0889f15071242b9d9127141a46d95d11
 Description:  Kernel library module for CD / DVD drives
 
 Package: kmod-cfg80211
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), iw, iwinfo, wifi-scripts, wireless-regdb
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 348160
-Filename: kmod-cfg80211_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 152639
-SHA256sum: 49a9b088402056ca05f5bb2472276cd5382104a00259c44437c61fb51be8fc8f
+Filename: kmod-cfg80211_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 152645
+SHA256sum: b2f112c3f56118ed699183b0fddbc372dca50d99c8e9230e0b49010177b06758
 Description:  cfg80211 is the Linux wireless LAN (802.11) configuration API.
 
 Package: kmod-chaoskey
@@ -1017,18 +1017,6 @@ Filename: kmod-dnsresolver_6.6.138-r1_mipsel_24kc.ipk
 Size: 5376
 SHA256sum: 0057300dc53926117270fed6ed4f2c277b7fd5542fad3373a70ef19b395f9bd6
 Description:  In-kernel DNS Resolver
-
-Package: kmod-dot11ah
-Version: 6.6.138.2.0.0-r2
-Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
-License: GPLv2
-Section: kernel
-Architecture: mipsel_24kc
-Installed-Size: 92160
-Filename: kmod-dot11ah_6.6.138.2.0.0-r2_mipsel_24kc.ipk
-Size: 28291
-SHA256sum: dda3aabd3fbd77c16aa94cb8da3e22dc6694096f3119fee56f92deb0179bf458
-Description:  Core 802.11ah shim driver module for Morse Micro HaLow chips.
 
 Package: kmod-eeprom-93cx6
 Version: 6.6.138-r1
@@ -2446,8 +2434,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: mipsel_24kc
 Installed-Size: 51200
 Filename: kmod-ikconfig_6.6.138-r1_mipsel_24kc.ipk
-Size: 38352
-SHA256sum: 99443d0a6ab7763c2c1ce7cdccd49ad48d1a3bfd34089b0e8e7f8cb82ea215e4
+Size: 38360
+SHA256sum: 00a7060a9f8677e8e5cbcad2b707ee7a00441510f2172402e5985117de6a456d
 Description:  Kernel configuration via /proc/config.gz
 
 Package: kmod-inet-diag
@@ -2979,16 +2967,16 @@ SHA256sum: 69aca2b1f2c6cfeb906501caf83940c8564be93a0444931686c74c139b860701
 Description:  PHY library
 
 Package: kmod-mac80211
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-cfg80211, kmod-crypto-cmac, kmod-crypto-ccm, kmod-crypto-gcm, hostapd-common
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 737280
-Filename: kmod-mac80211_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 330203
-SHA256sum: 1f72c1f96a7e262dc5e625d8be7ce83f1ad7e76bd7a8f7afd406f2bacf598832
+Filename: kmod-mac80211_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 330436
+SHA256sum: 53d1b651eb9f949951eaa231404cc4aa51720960e4b1eb6853107fff4da300e4
 Description:  Generic IEEE 802.11 Networking Stack (mac80211)
 
 Package: kmod-macvlan
@@ -3085,16 +3073,18 @@ SHA256sum: 827814d3a4897f6b2c9d398a8d8fc58e12cafe7736d548ec039e210f7a841901
 Description:  Modular ISDN driver support
 
 Package: kmod-mm6108
-Version: 6.6.138.mm6108-2.0.1-r2
-Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-dot11ah, kmod-mmc, kmod-mac80211, kmod-lib-crc7, kmod-trelay
+Version: 6.6.138.2.2.2-r6
+Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-lib-crc7, kmod-mmc, kmod-trelay
+Conflicts: kmod-mm8108
 Provides: kmod-morse
+License: GPLv2
 Section: kernel
 Architecture: mipsel_24kc
-Installed-Size: 542720
-Filename: kmod-mm6108_6.6.138.mm6108-2.0.1-r2_mipsel_24kc.ipk
-Size: 236223
-SHA256sum: cdde87da4eb4c5475988f0f89ccf098242ff797a8b319932a4ca23d8946aad4a
-Description:  This package contains the proprietary wireless driver for the MorseMicro mm6108 chip SDIO interface.
+Installed-Size: 768000
+Filename: kmod-mm6108_6.6.138.2.2.2-r6_mipsel_24kc.ipk
+Size: 263502
+SHA256sum: 5a6648547760f8a952e4efac5eb301a84dde45da4e80ecbf63ad191e63dd1ca7
+Description:  This package contains the wireless driver for the Morse Micro MM6108 chip SPI and SDIO interfaces.
 
 Package: kmod-mmc
 Version: 6.6.138-r1
@@ -3110,508 +3100,508 @@ SHA256sum: 3b20a4e8ef4aacf997de7478ad09cf3cb1b3fe9804853ab1ca90695576eb553f
 Description:  Kernel support for MMC/SD cards
 
 Package: kmod-mt76-connac
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: kmod-mt76-connac_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 24879
-SHA256sum: 7f371847ee7ab9ccbfca8a5a56041dd32cd173ff35e022f17424b0dceba43ef8
+Filename: kmod-mt76-connac_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 24880
+SHA256sum: edce29c859235503180ba4af1e00a5afee29876f8b44ebf6809ca5340bf2cf23
 Description:  MediaTek MT7615/MT79xx wireless driver common code
 
 Package: kmod-mt76-core
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 92160
-Filename: kmod-mt76-core_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 36873
-SHA256sum: 0af3ed79f489b94f37efc3c6b9c49afa46c7698a82b36af7d5ceddcd1019eedf
+Filename: kmod-mt76-core_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 36879
+SHA256sum: 3d67a1de49b968289647fc9bbc991645a8da654c1cd386c9ce4a721fd92254a4
 Description:  MediaTek MT76xx wireless driver
 
 Package: kmod-mt76-sdio
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-core, kmod-mmc
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt76-sdio_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 8086
-SHA256sum: e6e5cd949c62ad4166854aefce9da9bfc54a6a33df45b59a99620ddff233a36d
+Filename: kmod-mt76-sdio_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 8090
+SHA256sum: c69234d7a27f56bfc16773b1ee081e952ffb40d8406352a7143e302b7eb84aa0
 Description:  MediaTek MT7615/MT79xx SDIO driver common code
 
 Package: kmod-mt76-usb
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-usb-core, kmod-mt76-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt76-usb_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 8980
-SHA256sum: 6a78a79efc14fccfba847696051f1c40cecb560db23505eb2b0ac7db34c4a14a
+Filename: kmod-mt76-usb_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 8979
+SHA256sum: 5a265378f50976125acf2b6f60f6a296af0c7a57851e172273a8477b26df43b5
 Description:  MediaTek MT76xx wireless driver USB support
 
 Package: kmod-mt7601u
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-usb-core, mt7601u-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 71680
-Filename: kmod-mt7601u_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 30797
-SHA256sum: 0974fa854ba09e70ffebf702648b753d96cf6080686fe09a0b16563669ee7807
+Filename: kmod-mt7601u_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 30799
+SHA256sum: 3c1bcbd88b4a8d71250fd1f7898afa9640d27f54c42ee2c20b24b7b7df8dba20
 Description:  MT7601U-based USB dongles Wireless Driver
 
 Package: kmod-mt7603
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 194560
-Filename: kmod-mt7603_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 96415
-SHA256sum: 72470023523ad80b5a03a84900be096653608563b3d2fa12ee205fefa90f6036
+Filename: kmod-mt7603_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 96434
+SHA256sum: c5b954e3cc98c3969305b1e49e6fc395a55d0c6eb5676a09a42e986d20f371b7
 Description:  MediaTek MT7603 wireless driver
 
 Package: kmod-mt7615-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-core, kmod-mt76-connac, kmod-hwmon-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 92160
-Filename: kmod-mt7615-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 41975
-SHA256sum: da16c3c6363c213eccef7a4d960f753d33176743198d7e093cb3b722ee98674c
+Filename: kmod-mt7615-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 41954
+SHA256sum: 5f8236ca799e473cc12d5252d8d32dff2a69e32505fb9f22b0639972e0e8f31c
 Description:  MediaTek MT7615 wireless driver common code
 
 Package: kmod-mt7615-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7615e
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 604160
-Filename: kmod-mt7615-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 552434
-SHA256sum: 5c69cdc626d6caea8bd3be2376e744dac1b59e71658960a211aae1483b3abae0
+Filename: kmod-mt7615-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 552436
+SHA256sum: 5a38dd987708398e98455b89258d226b49a1494763a2a13a0ac069e17846819a
 Description:  MediaTek MT7615e firmware
 
 Package: kmod-mt7615e
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7615-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-mt7615e_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 8263
-SHA256sum: 1442ba28083f2fd5e07d99c6407dcee023342c8f6ee3ba335bb85a82db1ab52c
+Filename: kmod-mt7615e_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 8257
+SHA256sum: ead65696947afbdf0e5931399ae755fe8762c2caf81495ae95639f65a47e78b2
 Description:  MediaTek MT7615e wireless driver
 
 Package: kmod-mt7622-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7615e
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 389120
-Filename: kmod-mt7622-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 333212
-SHA256sum: bca4164320d9748dafa40b11623b0a2b47b97cb027ea11e1a67725dea55206a6
+Filename: kmod-mt7622-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 333216
+SHA256sum: 7f49c1bcb7cb77200d8236c51c5c5d5949ef62cf38f0b3e154465b92899a5758
 Description:  MediaTek MT7622 firmware
 
 Package: kmod-mt7663-firmware-ap
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 563200
-Filename: kmod-mt7663-firmware-ap_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 461154
-SHA256sum: 675775c3950b70c71c98fb1990cc82a72de1be0f257c74ea0b7387df18de5f55
+Filename: kmod-mt7663-firmware-ap_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 461150
+SHA256sum: 8905b007cc8f87bd23f017735bec1b81149304acb72fc5a123aab4e753f686f8
 Description:  MediaTek MT7663e firmware (optimized for AP)
 
 Package: kmod-mt7663-firmware-sta
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 727040
-Filename: kmod-mt7663-firmware-sta_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 564989
-SHA256sum: 87c0528bd48d2846d7e89fedd3cdc087a311395efefca4cc8cffab8c30dc2ca1
+Filename: kmod-mt7663-firmware-sta_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 564996
+SHA256sum: caa0101bb80bebc5b38eaac217fd435b685d4c4149f2000f1fe451c37bd354a2
 Description:  MediaTek MT7663e firmware (client mode offload)
 
 Package: kmod-mt7663-usb-sdio
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7615-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-mt7663-usb-sdio_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3876
-SHA256sum: 185aad18faf2f4f6a080d4128d9de5a16a3f4a93f533dfdc88dd2f2b95fdb27e
+Filename: kmod-mt7663-usb-sdio_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3872
+SHA256sum: aac041aef758e62d49d985a491c70d73054edcd5cc83d0b240a3feda7d140e1e
 Description:  MediaTek MT7663 USB/SDIO shared code
 
 Package: kmod-mt7663s
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-sdio, kmod-mt7615-common, kmod-mt7663-usb-sdio
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7663s_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 4381
-SHA256sum: e3012e727efdbcf5b30072286661770e3f2f9176424840422dd8d75621d1ab29
+Filename: kmod-mt7663s_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 4379
+SHA256sum: b903f1c7f5848afcea377e82b1a009aaf0ae193b73575da92999126fb693205d
 Description:  MediaTek MT7663s wireless driver
 
 Package: kmod-mt7663u
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-usb, kmod-mt7615-common, kmod-mt7663-usb-sdio
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7663u_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3955
-SHA256sum: 0b034244149d9140332a3e34b665acdef9210a58d2fd49e7642771e5abf60e7a
+Filename: kmod-mt7663u_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3956
+SHA256sum: 725753940e2599b3152f9ee327affee5f9cf4d221f79377bd70a7cd1b80e0279
 Description:  MediaTek MT7663u wireless driver
 
 Package: kmod-mt76
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mt76-core, kmod-mt76x2, kmod-mt7603
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-mt76_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 909
-SHA256sum: 162a52980e549a829acb9e0ff8356cd8ddf2c454e9e5aa3b6cda46d5ef1b8b61
+Filename: kmod-mt76_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 907
+SHA256sum: f52b549eb08a6281e7ccc5cc28c3207842d8c0fb39af65ccb364188b907101f1
 Description:  MediaTek MT76x2/MT7603 wireless driver (metapackage)
 
 Package: kmod-mt76x0-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76x02-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 122880
-Filename: kmod-mt76x0-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 60393
-SHA256sum: 03e64ed4dc2866f4c935282be8e9274290c15920debbfb7ea58a0919309c34b6
+Filename: kmod-mt76x0-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 60388
+SHA256sum: 7aac167f8ee28563047ff1e877710b18cc124b589590d376c4353c56fbd976aa
 Description:  MediaTek MT76x0 wireless driver common code
 
 Package: kmod-mt76x02-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: kmod-mt76x02-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 25543
-SHA256sum: 99c6da8c02adc279e109cca2aca8708cf0aa87ce5ba526cf9281b04803b4366a
+Filename: kmod-mt76x02-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 25546
+SHA256sum: bb713c19309daa5b6e332e767a1d7f9d3ddb9214d1394bda6af3bcfae69cdd6d
 Description:  MediaTek MT76x0/MT76x2 wireless driver common code
 
 Package: kmod-mt76x02-usb
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-usb, kmod-mt76x02-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt76x02-usb_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 5822
-SHA256sum: c5062bc3c13970b6f6ed8898fa9caeefe3b878a42af0f41ffd90def87db7f3d3
+Filename: kmod-mt76x02-usb_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 5820
+SHA256sum: f47e8f16f7d0fe098875b1153d8d0457c482b03c3b55d925209431c0a55dc090
 Description:  MediaTek MT76x0/MT76x2 USB wireless driver common code
 
 Package: kmod-mt76x0e
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76x0-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt76x0e_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 4440
-SHA256sum: 00c0493f3577541a7638baf162c6ef29860a6f88ffb7e4d09b6331e64f0c1a50
+Filename: kmod-mt76x0e_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 4434
+SHA256sum: 5827606af34bc7ecdc94fc96fb91b6228b6a1eb113f086638e48acac0622d850
 Description:  MediaTek MT76x0E wireless driver
 
 Package: kmod-mt76x0u
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76x0-common, kmod-mt76x02-usb
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt76x0u_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 5015
-SHA256sum: 23213ebd62efe2a6cad5f32922644dc95328d674085d84533e06b23f7a3ab4a6
+Filename: kmod-mt76x0u_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 5013
+SHA256sum: 77cc5c37600c1fb9e9992769afa4da11edb0711f5108786ed8beede6d1e669ce
 Description:  MediaTek MT76x0U wireless driver
 
 Package: kmod-mt76x2-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-core, kmod-mt76x02-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 133120
-Filename: kmod-mt76x2-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 79707
-SHA256sum: be8d50e50dac0a74eca59f8fc01011153955000751e0e6ba9bdb393a9b966af6
+Filename: kmod-mt76x2-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 79704
+SHA256sum: 3b0bc027a24c451bfbdcbce036119db51a84e7f0ae028df94f97c7f4e36dd991
 Description:  MediaTek MT76x2 wireless driver common code
 
 Package: kmod-mt76x2
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76x2-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-mt76x2_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 8204
-SHA256sum: 5274fca33400097e8d48dbc37318dcc631444076c38a40c89a646bd7b33ab907
+Filename: kmod-mt76x2_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 8195
+SHA256sum: 311e98ebb23bf2540bbc4ce87f6a9390afd9a0dffbcaff0ada3b8090cba1a087
 Description:  MediaTek MT76x2 wireless driver
 
 Package: kmod-mt76x2u
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76x2-common, kmod-mt76x02-usb
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-mt76x2u_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 8348
-SHA256sum: f50b8e723020a4157d36d7e97efbb86b21407c1fa70c5836f2b12f29cc39eb08
+Filename: kmod-mt76x2u_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 8349
+SHA256sum: 9936fbe7f8f172c9a6558d61b7f8f18ca807df24f178e7566eec248bfd7bfabf
 Description:  MediaTek MT76x2U wireless driver
 
 Package: kmod-mt7921-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt792x-common, kmod-mt7921-firmware, kmod-hwmon-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: kmod-mt7921-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 26760
-SHA256sum: 1fb39cd55a71f5b644b05d549ed038f50985584a9f78ce6652469732682dd730
+Filename: kmod-mt7921-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 26755
+SHA256sum: 0c8f3b432561a1faf9c3943640cb0cfa0195a38f7873e92f6c11a659bf9351c3
 Description:  MediaTek MT7921 wireless driver common code
 
 Package: kmod-mt7921-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 901120
-Filename: kmod-mt7921-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 512417
-SHA256sum: 5992b635ec98757b7edb57792ef796c6ec702044824fe0ea3f77cf6b26e04d60
+Filename: kmod-mt7921-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 512396
+SHA256sum: 17d894721841b233f3e4e947edf06cfa7a470fd667efe0514362a9ad5e7dabc6
 Description:  MediaTek MT7921 firmware
 
 Package: kmod-mt7921e
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7921-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7921e_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 6123
-SHA256sum: 447da988da3165ce54950c2d24f5ef69689931c711bc2d493bab1288f215e56f
+Filename: kmod-mt7921e_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 6121
+SHA256sum: 8d3e5db159ae7e2243a39bbf72598bb9ee201f0c47ed5a1a6d9343144f46013e
 Description:  MediaTek MT7921e wireless driver
 
 Package: kmod-mt7921s
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-sdio, kmod-mt7921-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7921s_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 5830
-SHA256sum: 9aa27e2585e249abb8e4d8c5631b7fee71555db21a4657964afe49512d45b653
+Filename: kmod-mt7921s_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 5825
+SHA256sum: b05068d002949c4941cd6666bc97a09faf373ed9ac5b36081869e5e18dc26254
 Description:  MediaTek MT7921S wireless driver
 
 Package: kmod-mt7921u
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt792x-usb, kmod-mt7921-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7921u_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3645
-SHA256sum: a980e9eb95406a356438866c5fb6b7358f7b426ad99d2ee04166e5440986f847
+Filename: kmod-mt7921u_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3644
+SHA256sum: 4049d5f8ed150a13962bb0da8214c593c2a2f31b67001d398d50c07e5e3f4a33
 Description:  MediaTek MT7921U wireless driver
 
 Package: kmod-mt7922-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 1167360
-Filename: kmod-mt7922-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 1092385
-SHA256sum: 8afd4bc88bb42ed8ea636cbe7832f78f53e062b4bd54706c47f1b086661bf7f2
+Filename: kmod-mt7922-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 1092389
+SHA256sum: 825e2fc6988d3df36c9f691702533f7a72c40b1cd988816a3623738a459fba7d
 Description:  MediaTek MT7922 firmware
 
 Package: kmod-mt7925-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt792x-common, kmod-hwmon-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 92160
-Filename: kmod-mt7925-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 42552
-SHA256sum: 31953d710e8aeb8623d1a2ee87e5c308c4b2177742038a6feaae63e1eb86ab39
+Filename: kmod-mt7925-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 42529
+SHA256sum: 77f107be3f4b9538b3c289535762fe479d44dec601be5d8b0102cd692b9336c2
 Description:  MediaTek MT7925 wireless driver common code
 
 Package: kmod-mt7925-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7925e
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 1310720
-Filename: kmod-mt7925-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 1288714
-SHA256sum: 8cd793b7d5ffea92431f6090b7887a5c0edbb8bc5946c6ef85eb48583d677d7b
+Filename: kmod-mt7925-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 1288715
+SHA256sum: e9dcaa8b44e42ca7a826c65c5c4744af676c548abce91bd4806a0108b03b37d9
 Description:  MediaTek MT7925 firmware
 
 Package: kmod-mt7925e
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7925-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7925e_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 5882
-SHA256sum: 1b3124b51234c3c47e8334e5a839b9009458733a31297767950968414964100d
+Filename: kmod-mt7925e_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 5872
+SHA256sum: 21ef40de4c510dca460f954770cd9721391afad4f35cb0ff2db802e0b4a44a6a
 Description:  MediaTek MT7925e wireless driver
 
 Package: kmod-mt7925u
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt792x-usb, kmod-mt7925-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-mt7925u_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3591
-SHA256sum: 7c394216cc3c1d9e69eb828d8442ce550a11815bbfe9b42fbd0eac5dec247bbd
+Filename: kmod-mt7925u_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3597
+SHA256sum: 634aea863987367026d4a918b623093882674dca94e79eae659545c72db1aa76
 Description:  MediaTek MT7925U wireless driver
 
 Package: kmod-mt792x-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-connac
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-mt792x-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 13899
-SHA256sum: b0cd971d7e48b771e73e451cafac6fbe8dfad3c161c831c9277264b1f624f6be
+Filename: kmod-mt792x-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 13901
+SHA256sum: 555a929e1ed8916a3e489e2c9dd93aeb9a72a912031255047d7e1495f190cc50
 Description:  MediaTek MT792x wireless driver common code
 
 Package: kmod-mt792x-usb
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt792x-common, kmod-mt76-usb
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-mt792x-usb_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3476
-SHA256sum: 058b552e3c997ce3a0e7ecb04c0a3f4798986405edee20abc4e8e3763f2e7009
+Filename: kmod-mt792x-usb_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3481
+SHA256sum: 2c4f90077bba01a23df23eddb137e9f4db0d15be739b4b530150968d5396769c
 Description:  MediaTek MT792x wireless driver USB code
 
 Package: kmod-mt7992-23-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7996e
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 2324480
-Filename: kmod-mt7992-23-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 2304625
-SHA256sum: 976ff171f49f7cf5612b49a9f07b44eb48ebdaa900ad59f93140ec689aca4723
+Filename: kmod-mt7992-23-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 2304627
+SHA256sum: f64dbf26a3d821f0cfc54798a933cbbbec3d862bbac8e2180a5e35a7bd8d738b
 Description:  MediaTek MT7996 firmware (2+3 antenna variant)
 
 Package: kmod-mt7992-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7996e
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 2375680
-Filename: kmod-mt7992-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 2345614
-SHA256sum: 2b774e74d94e2aefee48d98a559b40474bad81c1b748fe465ae12bb1a1957f8e
+Filename: kmod-mt7992-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 2345608
+SHA256sum: f3cd337f2540b0739566193031e6a330ea78f2ff021b166d59102f989ad46b75
 Description:  MediaTek MT7992 firmware
 
 Package: kmod-mt7996-233-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7996e, kmod-mt7996-firmware-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 3256320
-Filename: kmod-mt7996-233-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3230800
-SHA256sum: fde7d22ddffa21c6751cb2e4934ff247d18e3a7d91aea9632d7f50494a11b14e
+Filename: kmod-mt7996-233-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3230804
+SHA256sum: bc1265d0374d5a8ae42ff0143502a424323e399bfe40c3c4f59fae99e7dfa47b
 Description:  MediaTek MT7996 firmware (2+3+3 antenna variant)
 
 Package: kmod-mt7996-firmware-common
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 204800
-Filename: kmod-mt7996-firmware-common_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 192833
-SHA256sum: b6abcb1a7dd1eb5a23adac4c6c99d9653243b02c27ad36df78e9a04cc3b16988
+Filename: kmod-mt7996-firmware-common_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 192825
+SHA256sum: 6c74ebbc47422a7e2c65c02ba9da96da5e9fddaac426f8c9009cc083cd8f19ea
 Description:  MediaTek MT7996 firmware (common files)
 
 Package: kmod-mt7996-firmware
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt7996e, kmod-mt7996-firmware-common
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 3225600
-Filename: kmod-mt7996-firmware_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 3205262
-SHA256sum: b0683fad73576a85d6abe77c075d5137234ab43c5b1c9b562e89acad6e28a4b7
+Filename: kmod-mt7996-firmware_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 3205261
+SHA256sum: 2c21931a38291c886ddc0ee5ddc19ebdbe49817ca7af50245695cc8ad13a0058
 Description:  MediaTek MT7996 firmware
 
 Package: kmod-mt7996e
-Version: 6.6.138.2025.11.06~eb567bc7-r1
+Version: 6.6.138.2025.11.06~eb567bc7-r5
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mt76-connac, kmod-hwmon-core
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 163840
-Filename: kmod-mt7996e_6.6.138.2025.11.06~eb567bc7-r1_mipsel_24kc.ipk
-Size: 69836
-SHA256sum: 1a0db328bfe543a88673673129a8303fa0aaff65c4d13a8f6753883e86a49003
+Filename: kmod-mt7996e_6.6.138.2025.11.06~eb567bc7-r5_mipsel_24kc.ipk
+Size: 69841
+SHA256sum: 8db6d934974b944151980bf5a89725deb6f06c5bd2f08a8451004c6da8e45be0
 Description:  MediaTek MT7996E wireless driver
 
 Package: kmod-mux-core
@@ -4140,16 +4130,16 @@ Description:  The IEEE 1588 standard defines a method to precisely
  synchronize distributed clocks over Ethernet networks.
 
 Package: kmod-qcom-qmi-helpers
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1)
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-qcom-qmi-helpers_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 8230
-SHA256sum: 96ba0c1c2b85c617a5038a362f19cb030dfde94e9755a763ac8b79378d2a5933
+Filename: kmod-qcom-qmi-helpers_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 8223
+SHA256sum: f9dd29d31c3d72015529b874ca65697cfe76cbe7c517ecd1fb7394cba6d8f41a
 Description:  Qualcomm QMI backports helpers
 
 Package: kmod-qlcnic
@@ -4459,172 +4449,172 @@ Description:  Kernel support for RMNET module which is used for handling data in
  path. RMNET devices can be attached to any IP mode physical device.
 
 Package: kmod-rsi91x-sdio
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, kmod-mmc, kmod-rsi91x, rs9113-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rsi91x-sdio_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 10707
-SHA256sum: 8e0751f86c9284db04c11e4162a2d8cb0b0f81a04fed9ac4f2ab5ca8eab90c99
+Filename: kmod-rsi91x-sdio_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 10700
+SHA256sum: afd9d0a03c086f8cbd89326290f46b8e603c445778be0642c67970f37e11b665
 Description:  Redpine Signals SDIO bus support
 
 Package: kmod-rsi91x-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-usb-core, kmod-mac80211, kmod-rsi91x, rs9113-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rsi91x-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7315
-SHA256sum: d68d82ada5130a12d975b72d58f746fc8dcc0a186d2b754f1a54dcc8d512ffe9
+Filename: kmod-rsi91x-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7311
+SHA256sum: acff2f93f63dc291b0df73e5f6a4320ddb081743a146cbe62a7f7591ccec5520
 Description:  Redpine Signals USB bus support
 
 Package: kmod-rsi91x
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, rs9113-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: kmod-rsi91x_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 32773
-SHA256sum: 49869df37eff804662fb147bfbadd1e7544ca8a0d8a1850ad656feafe32b1155
+Filename: kmod-rsi91x_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 32770
+SHA256sum: 9306f028ad17fdbdac3bf3a6de93aec3435a7683f668216456472d75b8ed69d6
 Description:  Redpine Signals Inc 91x WLAN driver support
 
 Package: kmod-rt2800-lib
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-lib, kmod-lib-crc-ccitt
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: kmod-rt2800-lib_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 48742
-SHA256sum: 5712f8831857542177f96d29c69c3b672f64acbd164352ff0416525d75f722a1
+Filename: kmod-rt2800-lib_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 48778
+SHA256sum: bcb92500d73e478695e49b4cbbe2333996203e9345bf5a98d580e216adfd6539
 Description:  Ralink Drivers for RT2x00 cards (rt2800 LIB)
 
 Package: kmod-rt2800-mmio
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2800-lib, kmod-rt2x00-mmio
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rt2800-mmio_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 5387
-SHA256sum: 6a95792ff35aad67c4fc5897384b6e9e411d32278d3975f0208ed292af3923a4
+Filename: kmod-rt2800-mmio_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 5382
+SHA256sum: ad2dcc5da8980f162a91da076614e1e45a0c2f57c853ee52d16a72ec34873147
 Description:  Ralink Drivers for RT2x00 cards (RT28xx/RT3xxx MMIO)
 
 Package: kmod-rt2800-pci
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-pci, kmod-rt2800-lib, kmod-rt2800-mmio, kmod-eeprom-93cx6, rt2800-pci-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rt2800-pci_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 4723
-SHA256sum: b438ad60d9b3d6aaa930e9c3095ca4920b23a0c470b7204e90e78f32d75464f1
+Filename: kmod-rt2800-pci_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 4710
+SHA256sum: 3ce0f9c8ae08f4019c88f72301f0102032c3753790e58d53c6063da560e9a1c6
 Description:  Ralink Drivers for RT2x00 cards (RT2860 PCI)
 
 Package: kmod-rt2800-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-usb, kmod-rt2800-lib, kmod-lib-crc-ccitt, rt2800-usb-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rt2800-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7585
-SHA256sum: 538154517b87e1e4f68fee115e40e771c69b8ac928be1e6d45143e136a8482d6
+Filename: kmod-rt2800-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7576
+SHA256sum: 6e8dfd0901144adf672653d420d508bb46be781ee2e974982728ce2fbc51f4e4
 Description:  Ralink Drivers for RT2x00 cards (RT2870 USB)
 
 Package: kmod-rt2x00-lib
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: kmod-rt2x00-lib_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 23567
-SHA256sum: e849f863f501c7de7b576ab089a374238621831cb9dbd4871a6f11d820097efb
+Filename: kmod-rt2x00-lib_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 23576
+SHA256sum: bb96e02d0b89b78598181cbb8be14e365279a489d27ef8b5a65877baf7b0badb
 Description:  Ralink Drivers for RT2x00 cards (LIB)
 
 Package: kmod-rt2x00-mmio
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-lib
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rt2x00-mmio_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 2856
-SHA256sum: f1cc7368eceec8951f96c4b1e8422c88ef1305112a85881b5cce9c23036f0c73
+Filename: kmod-rt2x00-mmio_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 2853
+SHA256sum: 915dae33d1ef14f29af98898cc65306dae1f89e3ed7f72f92d6219f5e4d52084
 Description:  Ralink Drivers for RT2x00 cards (MMIO)
 
 Package: kmod-rt2x00-pci
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-mmio, kmod-rt2x00-lib
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rt2x00-pci_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 2708
-SHA256sum: 59f55daec6c2f1ed879a0120b7c8ef23040676776c2e229ef9ecae83f65595a9
+Filename: kmod-rt2x00-pci_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 2699
+SHA256sum: 43b5f98ac0063f1c3b7b87e6b3f5acb5ac5b06a42ca9db4504a09bea4a01b376
 Description:  Ralink Drivers for RT2x00 cards (PCI)
 
 Package: kmod-rt2x00-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-lib, kmod-usb-core
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rt2x00-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7141
-SHA256sum: 8cdb23983c2941d1bb990c96188966d5cb3bff8f1d3a8bba99a60082062717d4
+Filename: kmod-rt2x00-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7133
+SHA256sum: f7d8d485a0a1cc7a2732400d1f90104547562f26d7b158f788125a97c880955d
 Description:  Ralink Drivers for RT2x00 cards (USB)
 
 Package: kmod-rt61-pci
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-pci, kmod-eeprom-93cx6, kmod-lib-crc-itu-t, rt61-pci-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-rt61-pci_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 13163
-SHA256sum: 8cbb6e7dee62a3ddca6ba9c9abe3ad918c6f5d3ba4d55160ed59b02b30c95503
+Filename: kmod-rt61-pci_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 13160
+SHA256sum: c884b6c6585dff495dfe685bd022a4e8737e1008fbfbbc045c5540ffc505e2e2
 Description:  Ralink Drivers for RT2x00 cards (RT2x61 PCI)
 
 Package: kmod-rt73-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rt2x00-usb, kmod-lib-crc-itu-t, rt73-usb-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rt73-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 11601
-SHA256sum: 12714142bff683d3ed9e2bc73f065c148ba18132326b0d18e32f04543c0b2673
+Filename: kmod-rt73-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 11599
+SHA256sum: da7846945004561230ba6a9fb1d4de1bfa140ce08afaac7a448ca77da54bfa6b
 Description:  Ralink Drivers for RT2x00 cards (RT73 USB)
 
 Package: kmod-rtc-ds1307
@@ -4799,133 +4789,133 @@ SHA256sum: a8baeece839ad186ba26481d2119164da9c888bced20957b982a79d1636fb70f
 Description:  Kernel module for Xicor Intersil X1205 I2C RTC chip
 
 Package: kmod-rtl8192c-common
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-rtl8192c-common_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 17840
-SHA256sum: 2f2d35eaed15b89c0d64b0b7167338ac4aced011ff69756b2261a0d665efb764
+Filename: kmod-rtl8192c-common_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 17828
+SHA256sum: 1db6c6698876df0f0f61521d6c25bab0d2d51ae6b891941cb97463a99346bd59
 Description:  Realtek RTL8192CE/RTL8192CU common support module
 
 Package: kmod-rtl8192ce
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-pci, kmod-rtl8192c-common, rtl8192ce-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: kmod-rtl8192ce_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 23403
-SHA256sum: fb2ac4a4a959a155a4e1bb33be3b150544a5ade70b3157b46a4783b8aea08862
+Filename: kmod-rtl8192ce_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 23416
+SHA256sum: e6a75fcfa588a04134208aea1d9a8b71adf7aa0e04f88d66cf3f1e58a7854bf8
 Description:  Realtek RTL8192CE/RTL8188CE support
 
 Package: kmod-rtl8192cu
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-usb, kmod-rtl8192c-common, rtl8192cu-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 71680
-Filename: kmod-rtl8192cu_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 24679
-SHA256sum: 517d0a5fef4ce375386c1b15120692d9ad0e51ec28669b633c732fd9548fef61
+Filename: kmod-rtl8192cu_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 24676
+SHA256sum: 1d046d18f22d46d8258a919ce5f5e18d5a278d3e441261b88a1d8aaf86cab015
 Description:  Realtek RTL8192CU/RTL8188CU support
 
 Package: kmod-rtl8192d-common
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-rtl8192d-common_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 19793
-SHA256sum: 214bcaa6d20fa2a33eb3257cf59c52d1919bb8baa4be1283e8cb98dfa4fd25cf
+Filename: kmod-rtl8192d-common_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 19778
+SHA256sum: 4f263e5dc04dfacac61b86f3526f0305b7ab79a7b03bf45f2fb2c447d2942268
 Description:  Realtek RTL8192DE/RTL8192DU common support module
 
 Package: kmod-rtl8192de
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-pci, kmod-rtl8192d-common, rtl8192de-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: kmod-rtl8192de_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 27009
-SHA256sum: 1229bade14d817f529a9a701d539d544efe3364b768b4906d4d1af861f3b5514
+Filename: kmod-rtl8192de_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 27016
+SHA256sum: ebc9eb60eff2bb7430159bc79eba15fc63a94258eadb4eae81398f505710a921
 Description:  Realtek RTL8192DE/RTL8188DE support
 
 Package: kmod-rtl8192du
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-usb, kmod-rtl8192d-common, rtl8192du-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: kmod-rtl8192du_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 26762
-SHA256sum: 8647acfff80293a2f5a034e66097f075bd4b41927e98a56eee3988d600c3be7f
+Filename: kmod-rtl8192du_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 26758
+SHA256sum: db145dc8993b52bf81c025733df0aac9fabc0632146b780fc95d2a36e40f82ab
 Description:  Realtek RTL8192DU support
 
 Package: kmod-rtl8192se
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-pci, rtl8192se-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 71680
-Filename: kmod-rtl8192se_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 28557
-SHA256sum: aa86d3289c3ff72ab61111a4208a67e7a33f47fb01bd989c0ad234571e444e15
+Filename: kmod-rtl8192se_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 28552
+SHA256sum: fe0bd269507196f87f1aeb8265ca2fdc066cefb2f84fb10c38cb4ac602e6bc10
 Description:  Realtek RTL8192SE/RTL8191SE support
 
 Package: kmod-rtl8723-common
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rtl8723-common_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 5363
-SHA256sum: af441ed62951352a5eac2c5d11ed84a543d7fbcc3a7452cfcd88ce06b4ca76b7
+Filename: kmod-rtl8723-common_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 5365
+SHA256sum: 77a732145d4e4cc51723ee1f78f1badc04defa155e8442aa998c2737336d55c8
 Description:  Realtek RTL8723AE/RTL8723BE common support module
 
 Package: kmod-rtl8723be
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-btcoexist, kmod-rtlwifi-pci, kmod-rtl8723-common, rtl8723be-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 92160
-Filename: kmod-rtl8723be_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 36740
-SHA256sum: 201256ee7d85f91933164f601f86238134dd6a8844e43574cad8b30f005fc62d
+Filename: kmod-rtl8723be_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 36730
+SHA256sum: 7d42f185dc2cd49782b0f160a57451fd880db53e493f70e2a2fb901bdd539f6a
 Description:  Realtek RTL8723AE/RTL8723BE support
 
 Package: kmod-rtl8723bs
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mmc, kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 430080
-Filename: kmod-rtl8723bs_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 182958
-SHA256sum: 7767c9427ffea556f365f121b0b026702c89bcb6eb52232e6609b51d24d20329
+Filename: kmod-rtl8723bs_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 182914
+SHA256sum: bccf07765568f7dddd18154cbb6d467c4ccc15cebb79c683d6a611dfb062cbee
 Description:  This option enables support for RTL8723BS SDIO drivers, such as the wifi found
  on the 1st gen Intel Compute Stick, the CHIP and many other Intel Atom and ARM
  based devices.
@@ -4944,29 +4934,29 @@ SHA256sum: 47849f79053a81168c0a513d64b24894a43fe6af316c0ae7e3c7cd9b7d9f18e0
 Description:  Driver for Realtek 8812 AU devices comfast 912-ac, etc
 
 Package: kmod-rtl8821ae
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi-btcoexist, kmod-rtlwifi-pci, rtl8821ae-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 245760
-Filename: kmod-rtl8821ae_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 59829
-SHA256sum: 29cc257dbb9fd52fb9664d1d598430042777f9db700f9b83fc07420c79010026
+Filename: kmod-rtl8821ae_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 59818
+SHA256sum: fea27445fa6f39170442b9624e440d5310ea3204e82053b507b278ba03fbfe3b
 Description:  Realtek RTL8821AE support
 
 Package: kmod-rtl8xxxu
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-usb-core, kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 215040
-Filename: kmod-rtl8xxxu_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 73445
-SHA256sum: d9bf0ca81570e0845a562cd84dca8b851b04d15770a17dc0af37f84d13928906
+Filename: kmod-rtl8xxxu_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 73459
+SHA256sum: c743b8481c7767829656df5c9cc5bfd091189554db52ea37648e771f4c50bc63
 Description:  This is an alternative driver for various Realtek RTL8XXX
  parts written to utilize the Linux mac80211 stack.
  The driver is known to work with a number of RTL8723AU,
@@ -4990,458 +4980,458 @@ Description:  This is an alternative driver for various Realtek RTL8XXX
  Please report your results!
 
 Package: kmod-rtlwifi-btcoexist
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 153600
-Filename: kmod-rtlwifi-btcoexist_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 49141
-SHA256sum: 080b443fe79ee65d20283c9c511a41367b1e2669139ec98377b3865dcbc1ccea
+Filename: kmod-rtlwifi-btcoexist_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 49143
+SHA256sum: e9ce9ce025bf9318f560564088d3a43c32b9500ad0616853453d3d75d724ef32
 Description:  Realtek BT coexist support
 
 Package: kmod-rtlwifi-pci
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtlwifi
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rtlwifi-pci_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 12124
-SHA256sum: a2c5b03319426badcb965bcfcfb0359d5d56065e307254aaeea1ac5886cae855
+Filename: kmod-rtlwifi-pci_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 12125
+SHA256sum: 2ff5737f16b34684c946348c29093629a866b5f9727315245c8768aec9567d33
 Description:  Realtek common driver part (PCI support)
 
 Package: kmod-rtlwifi-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-usb-core, kmod-rtlwifi
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rtlwifi-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7930
-SHA256sum: 45f85df57e82fe37dfbf60afe61d50aae14d7fda487a896ff4cf888ad63fe2e3
+Filename: kmod-rtlwifi-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7925
+SHA256sum: bc75467de9d468ae34a8c207e8fd05a21d9d3eb7708fe983e50afe22de0fb534
 Description:  Realtek common driver part (USB support)
 
 Package: kmod-rtlwifi
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: kmod-rtlwifi_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 32116
-SHA256sum: 39085c602241928cc22a047867b9adc65be6503a117a262428630381be384c3a
+Filename: kmod-rtlwifi_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 32120
+SHA256sum: 9c6c5de108d421c14ad111f3480e0d2fda8dfb430194c60b97a6f3f62e2b94fc
 Description:  Realtek common driver part
 
 Package: kmod-rtw88-8723d
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-8723x, rtl8723de-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-rtw88-8723d_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 13024
-SHA256sum: a038f72554cdf4226a773730870f13758bd7e59305629e551cebd3ec3ab0b032
+Filename: kmod-rtw88-8723d_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 13010
+SHA256sum: 17ef9462662e263011c48d287d05019ff19de1530d46f1b513d9b897f8c7e677
 Description:  Realtek RTL8723D family support
 
 Package: kmod-rtw88-8723de
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-pci, kmod-rtw88-8723d
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8723de_6.6.138.6.12.61-r1_mipsel_24kc.ipk
+Filename: kmod-rtw88-8723de_6.6.138.6.12.61-r3_mipsel_24kc.ipk
 Size: 1895
-SHA256sum: 3496f20732ebb414e7b349ab3fe7c431935e2af34d6a4b0f4c0fad4060eaa890
+SHA256sum: 54baa6ee85c4edfd27fa1edc9849802763a3939f21af7826a89a321f1a9caf2f
 Description:  Realtek RTL8723DE support
 
 Package: kmod-rtw88-8723ds
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-sdio, kmod-rtw88-8723d
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8723ds_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 1875
-SHA256sum: 29161a600396e74cc2a8991f59a63455efd99fd31c3caba60e278617fc044304
+Filename: kmod-rtw88-8723ds_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1869
+SHA256sum: 300d75370ad89c0fe58902740643074eef05617384a243075868bbcfb0079e1a
 Description:  Realtek RTL8723DS support
 
 Package: kmod-rtw88-8723du
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-usb, kmod-rtw88-8723d
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8723du_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 1913
-SHA256sum: 61b68767161cba1087a4c8d100bfe9d9741f63f02332f62356732b02ad8b01ac
+Filename: kmod-rtw88-8723du_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1905
+SHA256sum: 379b52a96bb569915a3c7aa985f19780edbced6067ab5d04a8aecda26b6c8e1a
 Description:  Realtek RTL8723DU support
 
 Package: kmod-rtw88-8723x
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rtw88-8723x_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 4904
-SHA256sum: ff0f890f04958695b97c3b3c80b92244165f87b2cd980cd6451cbca97b281e38
+Filename: kmod-rtw88-8723x_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 4899
+SHA256sum: 80a8208fc90b670281536ec3c5bf8a9cfe464a89be2798538a8237d57979cd27
 Description:  Realtek RTL8723x family support
 
 Package: kmod-rtw88-8812a
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-88xxa
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-rtw88-8812a_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 12292
-SHA256sum: 4ec220671b3e150b68efc40dd2376c61d74270eb5d8dce05f423ddee0489faf3
+Filename: kmod-rtw88-8812a_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 12290
+SHA256sum: ee23cdefb058414b5f80e93bf2b8e61ffbb98edc0022fcc5d26825bb24581f5c
 Description:  Realtek RTL8812A family support
 
 Package: kmod-rtw88-8812au
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-8812a, rtl8812a-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8812au_6.6.138.6.12.61-r1_mipsel_24kc.ipk
+Filename: kmod-rtw88-8812au_6.6.138.6.12.61-r3_mipsel_24kc.ipk
 Size: 2156
-SHA256sum: b782d304f55c8f3d23846eb9aa051e4db2faad4764d3527948cc32805e898111
+SHA256sum: 55f6e61f6ccf8b8555bbec14a1bd15be9943123ed7fe299ae49ea88a11378599
 Description:  Realtek RTL8812AU support
 
 Package: kmod-rtw88-8821a
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-88xxa
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: kmod-rtw88-8821a_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 10874
-SHA256sum: 5d36c40798ec4e5e66c0f34785710fc5f6af44d9178284bf4650da0b3bdecd2c
+Filename: kmod-rtw88-8821a_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 10875
+SHA256sum: 410d38d2329bdf25c39851f9cd2d659dc4f6275a8d8d72132965dfb9ca49b07b
 Description:  Realtek RTL8821A family support
 
 Package: kmod-rtw88-8821au
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-8821a, rtl8821a-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8821au_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 2082
-SHA256sum: a28bc72ba2cc22748d0503446f9da10e487ab337e56ffe26e9ff1d8c74b0d820
+Filename: kmod-rtw88-8821au_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 2078
+SHA256sum: af16cc0e7b2bfaac97d178df552adac49bde3f5adea779079095b26f4df75c2f
 Description:  Realtek RTL8821AU support
 
 Package: kmod-rtw88-8821c
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88, rtl8821ce-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 92160
-Filename: kmod-rtw88-8821c_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 21451
-SHA256sum: 31da0c7549718860911c4671308cdf90f1edc6875933693abdf02684b1c12c50
+Filename: kmod-rtw88-8821c_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 21479
+SHA256sum: 1e263d910fb74573d2d8a27f3b8ce57eadbf7098fd8d83257f51cfa9fa043a29
 Description:  Realtek RTL8821C family support
 
 Package: kmod-rtw88-8821ce
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-pci, kmod-rtw88-8821c
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8821ce_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 1903
-SHA256sum: 78809f9a7b6640119e883eb33b3c2e82765273c9bc5e7e731f5a7020fc800225
+Filename: kmod-rtw88-8821ce_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1900
+SHA256sum: 8f2a7b39b4b6f7bd73699850a5a5f542c333458af690591528e826f0aec057e9
 Description:  Realtek RTL8821CE support
 
 Package: kmod-rtw88-8821cu
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-usb, kmod-rtw88-8821c
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8821cu_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 2005
-SHA256sum: 2402bc5c3da710a4fc1cb1dd4e6d28eb794ba224f90f4241c9633e1abe4761a3
+Filename: kmod-rtw88-8821cu_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1998
+SHA256sum: 1c2e14dddc9bb11b2490fddf1e79c465cf64cbfd69ff713b3413862b7a055d0c
 Description:  Realtek RTL8821CU support
 
 Package: kmod-rtw88-8822b
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88, rtl8822be-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 215040
-Filename: kmod-rtw88-8822b_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 32617
-SHA256sum: d473618b033b227d556b50f7187f11769530c10d08e8469bebb0a9a657d3f0bd
+Filename: kmod-rtw88-8822b_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 32629
+SHA256sum: b7a44e4657ae2d176a727353ec971c7aeecf5dee0257c067324a3913100f4f6f
 Description:  Realtek RTL8822B family support
 
 Package: kmod-rtw88-8822be
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-pci, kmod-rtw88-8822b
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8822be_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 1895
-SHA256sum: d4b9a605cb644664681f834aa7177504e8a4e664eee3a94b3ea2dea2df863ad1
+Filename: kmod-rtw88-8822be_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1892
+SHA256sum: c4b699a4fa3c292d385ccd4126af997bea871b88a0bc88a3da7cae683e006d63
 Description:  Realtek RTL8822BE support
 
 Package: kmod-rtw88-8822bu
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-usb, kmod-rtw88-8822b
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8822bu_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 2132
-SHA256sum: fe303281d802df12de62693310316f4d1d7fd7becf0f0ccf93d5cd9bd93aefd7
+Filename: kmod-rtw88-8822bu_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 2130
+SHA256sum: 2d53b19534ca408d0cb32fd19c852c1aa0111006d9fe1b3f04dbdc563f54859c
 Description:  Realtek RTL8822BU support
 
 Package: kmod-rtw88-8822c
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88, rtl8822ce-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 460800
-Filename: kmod-rtw88-8822c_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 52470
-SHA256sum: 32b0fb55a3afa23b8fa2479238a46f60b7a01c0066434afc78a27afb5c42c54e
+Filename: kmod-rtw88-8822c_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 52474
+SHA256sum: 674d80a2398ff2e18d97514fc60862f2a25daac6d3d82fd44717bacf0ad5faa7
 Description:  Realtek RTL8822C family support
 
 Package: kmod-rtw88-8822ce
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-pci, kmod-rtw88-8822c
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8822ce_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 1903
-SHA256sum: 32c37aa51eaccd63591043657a4dc07417b67c97a2d0ba46cad156b84c3c1346
+Filename: kmod-rtw88-8822ce_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1896
+SHA256sum: d145783eee3161c0d98983e86674bf5172938c8c3d87d1e5d1ae1e14bc2149bf
 Description:  Realtek RTL8822CE support
 
 Package: kmod-rtw88-8822cu
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-usb, kmod-rtw88-8822c
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: kmod-rtw88-8822cu_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 1947
-SHA256sum: 266a2d69bb7d7330f008885850b73906b1ed96fcb942a109c67c8c7df8f3c898
+Filename: kmod-rtw88-8822cu_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 1940
+SHA256sum: d66e17d86da11a8493e30032b69e1e1706a83dde9f4ddb7425b755bdec81e375
 Description:  Realtek RTL8822CU support
 
 Package: kmod-rtw88-88xxa
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88-usb
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rtw88-88xxa_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 10857
-SHA256sum: dbacff80ff7cc83db75602d3a9dc01798c056df8f145c2bf121b660515bb0abf
+Filename: kmod-rtw88-88xxa_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 10855
+SHA256sum: 367520cc0ce402ea9ea7aacd24e0d8444a55036c11cb3e811175238893bdd2e0
 Description:  Realtek RTL8812A/RTL8821A family support
 
 Package: kmod-rtw88-pci
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rtw88-pci_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 10425
-SHA256sum: 6b02a02eceb06e4a8ca72a82b50078beaeac7d9a40408ce75fede5c8d4578d48
+Filename: kmod-rtw88-pci_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 10423
+SHA256sum: 0bc2a16bab9aaac315a94245c67849d4d6325d8f86afbff30291a0af70e5f3ab
 Description:  Realtek RTW88 PCI chips support
 
 Package: kmod-rtw88-sdio
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mmc, kmod-rtw88
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rtw88-sdio_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7368
-SHA256sum: dff6582217a130e48a32516717440aa639bc055f7452c10f7f0778969745f2b0
+Filename: kmod-rtw88-sdio_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7364
+SHA256sum: aa4ac547514510664d72ff0a9ef94901123dbb8ab023d2f57a0948ed4494fbd9
 Description:  Realtek RTW88 SDIO chips support
 
 Package: kmod-rtw88-usb
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw88, kmod-usb-core
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: kmod-rtw88-usb_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 7839
-SHA256sum: 590ff8fcf0903d9174dfd13282b5030a9dbb51049d6755f1ad2b449fe711102f
+Filename: kmod-rtw88-usb_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 7832
+SHA256sum: 0d5a7f8f45c8682f72fe0b044a346d575bdf7e10f52976674beb8bf71cce811e
 Description:  Realtek RTW88 USB chips support
 
 Package: kmod-rtw88
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 153600
-Filename: kmod-rtw88_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 64334
-SHA256sum: a8a5fde9a7fef8528a3880d931e89f17649dd0250848748500a547341b91d2b9
+Filename: kmod-rtw88_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 64324
+SHA256sum: 5ca14ddd0c0020d8cb07713d71850c06d502c49b49723c890f700d795be52214
 Description:  Realtek RTW88 common part
 
 Package: kmod-rtw89-8851be
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89-pci, rtl8851be-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 215040
-Filename: kmod-rtw89-8851be_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 38739
-SHA256sum: 5e6cb1c8c6e4d229e6116a2a382e6abde766e6334782deeb14ab45a2e56c414f
+Filename: kmod-rtw89-8851be_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 38769
+SHA256sum: d769e9fab4f74d3899656b6bdfec4fb25d749d727fc42ef874cff0856f32150c
 Description:  Realtek RTL8851BE support
 
 Package: kmod-rtw89-8852ae
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89-pci, rtl8852ae-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 634880
-Filename: kmod-rtw89-8852ae_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 57166
-SHA256sum: e1ba7a48f1106e2b9c102c61d98b83b3c09b9e3036d64edb616141f84eb86fc6
+Filename: kmod-rtw89-8852ae_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 57142
+SHA256sum: 92c6824517ea76bc2030e35edff59246e6085e5de188e2ac2ad72ce70ddca29e
 Description:  Realtek RTL8852AE support
 
 Package: kmod-rtw89-8852b-common
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89-pci
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: kmod-rtw89-8852b-common_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 11586
-SHA256sum: 48ef0c83c63167eb4a0a9f825579048e7d04538d4e9b05321bd19e597b1390da
+Filename: kmod-rtw89-8852b-common_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 11581
+SHA256sum: 91762e1b1a4e660fe149d87b722d4d0a203e4a180ea25df71fb19e8720efe709
 Description:  Realtek RTL8852B family support
 
 Package: kmod-rtw89-8852be
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89-8852b-common, rtl8852be-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 286720
-Filename: kmod-rtw89-8852be_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 42053
-SHA256sum: b46fe2e4cb50f3f77f475a99ea3f9ffee7a3ad243616cd8f77a6f5118ac5f47e
+Filename: kmod-rtw89-8852be_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 41874
+SHA256sum: 3d9db290ade52836729b61350ad59facff610edada84eb6071bf62e8c4d9ace3
 Description:  Realtek RTL8852BE support
 
 Package: kmod-rtw89-8852ce
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89-pci, rtl8852ce-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 860160
-Filename: kmod-rtw89-8852ce_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 67521
-SHA256sum: ededcb613801c8a52e5bec65a09e1813474ec9dc6d3eb77bc506f839acf9f333
+Filename: kmod-rtw89-8852ce_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 67531
+SHA256sum: f0d52b04ffd1db1b9710f95c0cfcecf183e5ea698b004d3c1fcec15536ec00f2
 Description:  Realtek RTL8852CE support
 
 Package: kmod-rtw89-8922ae
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89-pci, rtl8922ae-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 51200
-Filename: kmod-rtw89-8922ae_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 15938
-SHA256sum: 2f6cec26c10e5bdd0d68e02fc9af6c84cc19dc8f814bbda2f3e39f3759d28564
+Filename: kmod-rtw89-8922ae_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 15940
+SHA256sum: c81bad83222564c9e81b56aeca2c1e614e8824797c61954fee70f44e6bb68840
 Description:  Realtek RTL8922AE support
 
 Package: kmod-rtw89-pci
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-rtw89
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: kmod-rtw89-pci_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 22461
-SHA256sum: 2133f77d49a5170dc362e6f7002e49f5e3de31701b0a5f1228b425fca65ae8e9
+Filename: kmod-rtw89-pci_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 22470
+SHA256sum: 0197e17cb073c52ccacdd76d7e44e416e430a675db772a9c0b472bde60b1c9fa
 Description:  Realtek RTW89 PCI chips support
 
 Package: kmod-rtw89
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 512000
-Filename: kmod-rtw89_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 205941
-SHA256sum: 8259819d6c54b083b7911317b5397643ce35a717fc45bf225c0e5fa44ed2a143
+Filename: kmod-rtw89_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 205922
+SHA256sum: f1aa74be563a9388ae144a642a7775273e50617bc6c26581c31747f2cc4d898e
 Description:  Realtek RTW89 core
 
 Package: kmod-rxrpc
@@ -7904,16 +7894,16 @@ Description:  Support for the ARM SP805 wathchdog module.
  HiSilicon HI3660 among others.
 
 Package: kmod-wil6210
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mac80211, wil6210-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 317440
-Filename: kmod-wil6210_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 128338
-SHA256sum: 28405bded155303a951062f53aa9f101c075fc477bbf91c12f2c712b7436814c
+Filename: kmod-wil6210_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 128317
+SHA256sum: 31ea5c76997abf9e448415c48af6f48fe393be8a85ed59b473d0cb770bb16c08
 Description:  QCA/Wilocity 60g WiFi card wil6210 support
 
 Package: kmod-wireguard
@@ -7935,42 +7925,42 @@ Description:  WireGuard is a novel VPN that runs inside the Linux Kernel and uti
  alike, fit for many different circumstances. It uses UDP.
 
 Package: kmod-wl12xx
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-wlcore, wl12xx-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/wl12xx
 Architecture: mipsel_24kc
 Installed-Size: 71680
-Filename: kmod-wl12xx_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 18602
-SHA256sum: 33d9fb856856af8d6fe91f9caae245b231d2667ae5169f024b3708d56051dff6
+Filename: kmod-wl12xx_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 18592
+SHA256sum: 9fc7031112ccd2ef53f0c0657c8f5409725cbe44e1e8a8898fee11f0100fb608
 Description:  Kernel modules for TI WL12xx
 
 Package: kmod-wl18xx
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-wlcore, wl18xx-firmware
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/en/users/drivers/wl18xx
 Architecture: mipsel_24kc
 Installed-Size: 112640
-Filename: kmod-wl18xx_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 26465
-SHA256sum: 8c5fb8d3188188bbc9dd06044991827bf92601d419be0fa7a4b31c77bce945bd
+Filename: kmod-wl18xx_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 26460
+SHA256sum: bba9ac0b6cec7a3fe77387c5bcf049f2ded6ea46d9e532ce8434eea485d85544
 Description:  Kernel modules for TI WL18xx
 
 Package: kmod-wlcore
-Version: 6.6.138.6.12.61-r1
+Version: 6.6.138.6.12.61-r3
 Depends: kernel (=6.6.138~66c9f6f3b6d2728658aad22e6bccff6d-r1), kmod-mmc, kmod-mac80211
 License: GPL-2.0-only
 Section: kernel
 URL: https://wireless.wiki.kernel.org/
 Architecture: mipsel_24kc
 Installed-Size: 215040
-Filename: kmod-wlcore_6.6.138.6.12.61-r1_mipsel_24kc.ipk
-Size: 80099
-SHA256sum: 2643058736380ad9da5593620719910acc0ab8d0584094eef31ff76fab87a5fa
+Filename: kmod-wlcore_6.6.138.6.12.61-r3_mipsel_24kc.ipk
+Size: 80112
+SHA256sum: 669a79feda9acc96f99e41d5c38bdc40b24a8281557589a73643d5d789ea7b62
 Description:  This module contains some common parts needed by TI Wireless drivers.
 
 Package: kmod-wwan
