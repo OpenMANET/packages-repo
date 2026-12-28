@@ -1,0 +1,43 @@
+name: Publish packages to S3
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish-packages-main
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Assume the package publisher role
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: arn:aws:iam::502407452166:role/OpenMANETPackagePublisher
+          role-session-name: packages-${{ github.run_id }}
+          aws-region: us-east-1
+
+      - name: Upload packages before publishing their indexes
+        shell: bash
+        run: |
+          destination=s3://openmanet/packages/24.10/
+          aws s3 cp 24.10/ "$destination" --recursive --no-follow-symlinks --only-show-errors \
+            --exclude '*' --include 'packages/*.ipk' --include 'targets/*.ipk' \
+            --include 'packages/*.apk' --include 'targets/*.apk'
+
+          aws s3 cp 24.10/ "$destination" --recursive --no-follow-symlinks --only-show-errors \
+            --exclude '*' --include '*/Packages' --include '*/Packages.gz' \
+            --include '*/Packages.sig' --include '*/Packages.manifest' \
+            --include '*/index.json' --include '*/packages.adb' \
+            --cache-control 'no-cache'
