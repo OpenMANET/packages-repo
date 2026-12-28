@@ -2,14 +2,14 @@ name: Publish packages to S3
 
 on:
   push:
-    branches: [1.10-dev]
+    branches: [main]
 
 permissions:
   contents: read
   id-token: write
 
 concurrency:
-  group: publish-packages-1.10-dev
+  group: publish-packages-main
   cancel-in-progress: false
 
 jobs:
